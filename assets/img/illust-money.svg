@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-label="イメージイラスト:電卓と給付金の計算">
+<circle cx="190" cy="140" r="120" fill="#fff" opacity=".7"/>
+<rect x="60" y="60" width="130" height="180" rx="14" fill="#3b4560"/><rect x="74" y="76" width="102" height="40" rx="6" fill="#d9f2e3"/>
+<text x="168" y="106" font-family="sans-serif" font-size="24" font-weight="700" fill="#079b9b" text-anchor="end">¥¥¥</text>
+<g fill="#fff"><rect x="76" y="128" width="26" height="22" rx="4"/><rect x="112" y="128" width="26" height="22" rx="4"/><rect x="148" y="128" width="26" height="22" rx="4" fill="#f7962b"/><rect x="76" y="158" width="26" height="22" rx="4"/><rect x="112" y="158" width="26" height="22" rx="4"/><rect x="148" y="158" width="26" height="22" rx="4" fill="#f7962b"/><rect x="76" y="188" width="26" height="22" rx="4"/><rect x="112" y="188" width="26" height="22" rx="4"/><rect x="148" y="188" width="26" height="40" rx="4" fill="#f05454"/></g>
+<g transform="translate(210 70)"><circle cx="50" cy="50" r="46" fill="#ffc46b"/><circle cx="50" cy="50" r="36" fill="#f7962b"/><text x="50" y="64" font-family="sans-serif" font-size="40" font-weight="700" fill="#fff" text-anchor="middle">¥</text></g>
+<g transform="translate(232 160)"><circle cx="34" cy="34" r="32" fill="#ffc46b"/><circle cx="34" cy="34" r="24" fill="#f7962b"/><text x="34" y="45" font-family="sans-serif" font-size="28" font-weight="700" fill="#fff" text-anchor="middle">¥</text></g>
+<path d="M210 230c30 0 60-10 90-40" stroke="#079b9b" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M290 186l14 0-2 14" stroke="#079b9b" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M300 40l5 10 11 1-8 8 2 11-10-5-10 5 2-11-8-8 11-1z" fill="#f05454"/>
+</svg>

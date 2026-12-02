@@ -1,0 +1,28 @@
+# Pages CMS(https://pagescms.org)の設定。GitHubでログインすると、ブラウザから記事を書けます。
+media:
+  input: assets/img/uploads
+  output: /assets/img/uploads
+content:
+  - name: posts
+    label: 記事(ブログ・合格者の声・お得情報)
+    type: collection
+    path: content/posts
+    filename: "{year}-{month}-{day}-{fields.slug}.md"
+    view:
+      fields: [title, category, date]
+    fields:
+      - { name: title, label: タイトル, type: string, required: true }
+      - { name: date, label: 公開日, type: date, required: true }
+      - name: category
+        label: 種類
+        type: select
+        required: true
+        options:
+          values:
+            - { value: news, label: お得情報・お知らせ }
+            - { value: voice, label: 合格者の声 }
+            - { value: blog, label: ブログ }
+      - { name: slug, label: "URL用の英字(例: kyufukin-2027)", type: string, required: true }
+      - { name: description, label: 説明文(検索結果に表示・80〜120文字), type: text }
+      - { name: draft, label: 下書き(公開しない), type: boolean }
+      - { name: body, label: 本文, type: rich-text }

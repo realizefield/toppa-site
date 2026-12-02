@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" role="img" aria-label="イメージイラスト:朝日に向かって道を歩く学生">
+<circle cx="360" cy="190" r="110" fill="#ffd9a8"/><circle cx="360" cy="190" r="70" fill="#ffc46b"/>
+<path d="M0 300c120-40 260-50 520-20v120H0z" fill="#ffe7cc"/>
+<path d="M0 330c140-30 300-30 520 0v70H0z" fill="#ffd1a0"/>
+<path d="M180 400l120-130h30l-40 130z" fill="#fff6ec"/>
+<g fill="#9fd6a4"><circle cx="70" cy="290" r="34"/><circle cx="110" cy="270" r="40"/><circle cx="470" cy="280" r="30"/></g>
+<rect x="104" y="300" width="10" height="30" fill="#b07650"/>
+<!-- 学生(後ろ姿) -->
+<path d="M206 400l14-90h50l12 90z" fill="#3b4560"/>
+<path d="M196 330c0-50 20-86 50-86s52 36 52 86z" fill="#f7962b"/>
+<rect x="216" y="262" width="62" height="70" rx="14" fill="#f05454"/>
+<rect x="226" y="276" width="42" height="10" rx="5" fill="#d84343"/>
+<circle cx="247" cy="222" r="30" fill="#5a3b2e"/>
+<path d="M262 196l40-24 6 8-38 26z" fill="#fff"/>
+<path d="M150 120l10-20 10 20-20-8h20z" fill="#fff" opacity=".9"/>
+<g fill="#fff" opacity=".8"><circle cx="90" cy="80" r="4"/><circle cx="470" cy="70" r="5"/><circle cx="440" cy="110" r="3"/></g>
+<path d="M300 92l8 16 18 2-13 12 4 18-17-9-16 9 3-18-13-12 18-2z" fill="#fff"/>
+</svg>

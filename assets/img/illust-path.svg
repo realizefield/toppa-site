@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-label="イメージイラスト:階段をのぼって目標へ向かう">
+<rect width="720" height="360" fill="#eef6fd"/>
+<circle cx="580" cy="90" r="50" fill="#ffd9a8"/>
+<g fill="#21a6f3"><rect x="140" y="280" width="110" height="80"/><rect x="250" y="230" width="110" height="130" opacity=".85"/><rect x="360" y="180" width="110" height="180" opacity=".7"/><rect x="470" y="130" width="110" height="230" opacity=".55"/></g>
+<path d="M520 130V60" stroke="#3b4560" stroke-width="5"/><path d="M520 60h50l-12 14 12 14h-50z" fill="#f05454"/>
+<path d="M280 230c0-30 8-50 26-52h14c18 2 24 22 24 52z" fill="#f7962b"/><circle cx="312" cy="160" r="18" fill="#5a3b2e"/>
+<path d="M300 176h24v10h-24z" fill="#f6c9a8"/>
+<g fill="#fff"><circle cx="100" cy="80" r="20"/><circle cx="124" cy="74" r="26"/><circle cx="150" cy="84" r="18"/></g>
+<text x="700" y="345" font-family="sans-serif" font-size="12" fill="#9fb6cc" text-anchor="end">※イメージ</text>
+</svg>

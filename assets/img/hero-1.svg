@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" role="img" aria-label="イメージイラスト:机で勉強するお母さんと、となりで絵をかく子ども">
+<circle cx="400" cy="110" r="70" fill="#ffd9cf"/>
+<rect x="300" y="40" width="170" height="150" rx="10" fill="#fff" stroke="#f3c2b8" stroke-width="6"/>
+<line x1="385" y1="40" x2="385" y2="190" stroke="#f3c2b8" stroke-width="5"/><line x1="300" y1="115" x2="470" y2="115" stroke="#f3c2b8" stroke-width="5"/>
+<circle cx="430" cy="80" r="18" fill="#ffc46b"/>
+<path d="M110 120c0-14 10-22 22-22h12v42h-34z" fill="#9fd6a4"/><rect x="116" y="140" width="34" height="30" rx="4" fill="#f7962b"/>
+<rect x="40" y="290" width="440" height="16" rx="6" fill="#c98b62"/>
+<rect x="70" y="306" width="14" height="94" fill="#b07650"/><rect x="436" y="306" width="14" height="94" fill="#b07650"/>
+<!-- 母 -->
+<path d="M150 400c0-70 20-130 70-140h40c50 10 70 70 70 140z" fill="#f05454"/>
+<circle cx="240" cy="200" r="38" fill="#f6c9a8"/>
+<path d="M200 205c-4-40 18-62 42-62 26 0 46 20 40 62-6-22-20-34-40-34-22 0-36 12-42 34z" fill="#3b4560"/>
+<path d="M276 200c8 20 6 50-6 66l-14-6c10-14 12-38 8-58z" fill="#3b4560"/>
+<path d="M190 300l60-20 30 18-60 12z" fill="#f6c9a8"/>
+<rect x="250" y="248" width="120" height="44" rx="6" fill="#3b4560" transform="rotate(-4 310 270)"/>
+<rect x="262" y="256" width="96" height="28" rx="3" fill="#bfe4ff" transform="rotate(-4 310 270)"/>
+<path d="M150 292l90-6 4 6-94 6z" fill="#fff"/><path d="M150 292h80" stroke="#21a6f3" stroke-width="3"/>
+<!-- 子 -->
+<path d="M360 400c0-46 14-80 46-84h22c32 4 44 38 44 84z" fill="#21a6f3"/>
+<circle cx="416" cy="268" r="28" fill="#f6c9a8"/>
+<path d="M388 266c-2-28 14-42 30-42 18 0 32 14 28 42-4-14-14-22-28-22-16 0-26 8-30 22z" fill="#5a3b2e"/>
+<rect x="380" y="282" width="70" height="10" rx="2" fill="#fff" transform="rotate(6 415 287)"/>
+<path d="M392 286l10-8 8 9 10-7 10 8" stroke="#f05454" stroke-width="3" fill="none"/>
+<circle cx="60" cy="60" r="6" fill="#f7962b"/><circle cx="90" cy="34" r="4" fill="#21a6f3"/><circle cx="180" cy="50" r="5" fill="#f05454"/>
+</svg>

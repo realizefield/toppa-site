@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" role="img" aria-label="イメージイラスト:本とえんぴつ、勉強する中高生">
+<circle cx="380" cy="150" r="120" fill="#d8efff"/>
+<rect x="270" y="300" width="200" height="30" rx="4" fill="#21a6f3"/><rect x="280" y="270" width="180" height="30" rx="4" fill="#f7962b"/><rect x="290" y="240" width="170" height="30" rx="4" fill="#f05454"/>
+<rect x="290" y="306" width="170" height="4" fill="#fff" opacity=".6"/><rect x="296" y="276" width="150" height="4" fill="#fff" opacity=".6"/>
+<g transform="rotate(-30 420 160)"><rect x="400" y="60" width="26" height="170" fill="#ffc46b"/><path d="M400 230l13 34 13-34z" fill="#f6c9a8"/><path d="M409 254l4 10 4-10z" fill="#3b4560"/><rect x="400" y="52" width="26" height="14" fill="#f05454"/></g>
+<!-- 中学生 -->
+<path d="M60 400c0-70 24-110 70-114h26c46 4 66 44 66 114z" fill="#3b4560"/>
+<path d="M126 286l17 34 17-34z" fill="#fff"/>
+<circle cx="143" cy="232" r="38" fill="#f6c9a8"/>
+<path d="M104 232c-4-38 16-58 40-58 26 0 44 20 40 58-6-20-20-30-40-30-22 0-34 10-40 30z" fill="#2b2f3a"/>
+<rect x="92" y="320" width="100" height="70" rx="6" fill="#fff" stroke="#bfe4ff" stroke-width="4"/>
+<line x1="142" y1="320" x2="142" y2="390" stroke="#bfe4ff" stroke-width="4"/>
+<path d="M104 340h28M104 352h28M152 340h28M152 352h22" stroke="#9aa4b8" stroke-width="3"/>
+<!-- 高校生 -->
+<path d="M200 400c0-60 20-96 60-100h22c40 4 56 40 56 100z" fill="#079b9b"/>
+<circle cx="271" cy="252" r="32" fill="#f6c9a8"/>
+<path d="M236 256c-6-36 12-54 36-54 24 0 40 18 36 50-4-4-8-14-12-22-12 8-34 10-60 26z" fill="#5a3b2e"/>
+<path d="M300 236c10 16 10 40 2 54" stroke="#5a3b2e" stroke-width="10" stroke-linecap="round" fill="none"/>
+<rect x="236" y="330" width="56" height="74" rx="8" fill="#2b2f3a"/><rect x="242" y="338" width="44" height="56" rx="4" fill="#bfe4ff"/>
+<g fill="#f7962b"><circle cx="60" cy="80" r="6"/><circle cx="220" cy="60" r="4"/></g><circle cx="120" cy="120" r="5" fill="#f05454"/>
+</svg>

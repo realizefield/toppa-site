@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>看護学校の給付金シミュレーター｜ひとり親の高等職業訓練促進給付金はいくら?｜NPO法人Toppa</title>
+<meta name="description" content="ひとり親家庭の方が看護学校に進学するとき、いくら給付金・貸付を受けられるかを1分で計算。高等職業訓練促進給付金(返済不要)、看護師等修学資金、入学準備金・就職準備金の合計と、実質の自己負担額、熊本の申請窓口がわかります。">
+<link rel="canonical" href="https://www.toppaonline.com/kango/kyufukin/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="看護学校の給付金シミュレーター｜NPO法人Toppa">
+<meta property="og:description" content="ひとり親が看護学校に通うときの給付金・貸付の合計と、実質の自己負担額を1分で計算できます。">
+<meta property="og:url" content="https://www.toppaonline.com/kango/kyufukin/">
+<meta property="og:image" content="https://www.toppaonline.com/assets/img/ogp.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"看護学校 給付金シミュレーター","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"provider":{"@type":"EducationalOrganization","name":"NPO法人Toppa","url":"https://www.toppaonline.com/"}}
+</script>
+</head>
+<body>
+<!--HEADER-->
+<main>
+<div class="wrap crumb"><a href="/">ホーム</a> › <a href="/kango/">看護学校受験</a> › 給付金シミュレーター</div>
+
+<div class="page-hero page-hero-sim">
+  <div class="wrap hero-split">
+    <div>
+      <span class="label">1分でわかる</span>
+      <h1>看護学校の<br>給付金シミュレーター</h1>
+      <p>あてはまるものを選ぶだけで、受け取れる給付金・貸付の目安と、実質の自己負担額がわかります。お名前などの入力は必要ありません。</p>
+    </div>
+    <img src="/assets/img/illust-money.svg" alt="" width="360" height="280" class="hero-illust">
+  </div>
+</div>
+
+<section>
+  <div class="wrap sim">
+    <form id="sim" class="card sim-form" onsubmit="return false">
+      <fieldset>
+        <legend>1. どなたが看護学校に進学しますか?</legend>
+        <label class="chip"><input type="radio" name="who" value="oya" checked> ひとり親家庭のお母様・お父様</label>
+        <label class="chip"><input type="radio" name="who" value="ko"> ひとり親家庭のお子様(高校生など)</label>
+        <label class="chip"><input type="radio" name="who" value="other"> ひとり親家庭ではない社会人・学生</label>
+      </fieldset>
+      <fieldset data-for="oya ko">
+        <legend>2. 住民税はかかっていますか?</legend>
+        <label class="chip"><input type="radio" name="tax" value="hikazei"> 非課税世帯</label>
+        <label class="chip"><input type="radio" name="tax" value="kazei" checked> 課税世帯</label>
+        <label class="chip"><input type="radio" name="tax" value="unknown"> わからない</label>
+      </fieldset>
+      <fieldset>
+        <legend>3. 目指す学校</legend>
+        <label class="chip"><input type="radio" name="school" value="sei" checked> 正看護学校(3年)</label>
+        <label class="chip"><input type="radio" name="school" value="jun"> 准看護学校(2年)</label>
+      </fieldset>
+      <fieldset>
+        <legend>4. 学校の種類</legend>
+        <label class="chip"><input type="radio" name="type" value="minkan" checked> 民間立(医師会立・私立など)</label>
+        <label class="chip"><input type="radio" name="type" value="kokkou"> 国公立</label>
+      </fieldset>
+      <fieldset>
+        <legend>5. お住まい</legend>
+        <label class="chip"><input type="radio" name="area" value="kumamotoshi" checked> 熊本市</label>
+        <label class="chip"><input type="radio" name="area" value="kennai"> 熊本県内(熊本市以外)</label>
+        <label class="chip"><input type="radio" name="area" value="kengai"> 熊本県外</label>
+      </fieldset>
+      <fieldset>
+        <legend>6. 学費の総額(わかれば)</legend>
+        <div class="tuition"><input type="number" id="tuition" min="0" step="10" inputmode="numeric"> 万円 <span class="src" id="tuition-hint"></span></div>
+      </fieldset>
+    </form>
+
+    <div class="sim-result" id="result" aria-live="polite">
+      <p class="sim-loading">計算しています…</p>
+    </div>
+  </div>
+  <div class="wrap" style="max-width:820px">
+    <p class="src" id="sim-note">※金額は目安です。所得制限などの支給要件があり、実際の金額はお住まいの自治体の審査で決まります。</p>
+  </div>
+</section>
+
+<section class="alt" data-reveal>
+  <div class="wrap" style="max-width:820px">
+    <h2>3つの制度のかんたん解説</h2>
+    <div class="card" style="margin-top:24px">
+      <h3 style="margin-top:0">① 高等職業訓練促進給付金(返済不要)</h3>
+      <p>ひとり親家庭のお母様・お父様が、看護師などの資格を取るために養成校に通う間、生活費として毎月支給されます。<b>返す必要はありません。</b>最後の12か月は月4万円増額され、卒業時には修了支援給付金も出ます。児童扶養手当を受けている方、または同じくらいの所得の方が対象です。</p>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <h3 style="margin-top:0">② 看護師等修学資金(条件を満たせば返済免除)</h3>
+      <p>看護学校の在学生に、都道府県が毎月貸し付ける制度です。卒業後、県内の対象施設で一定期間働くと<b>返済が免除</b>されます。ひとり親家庭でなくても利用できます。</p>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <h3 style="margin-top:0">③ 入学準備金・就職準備金の貸付(条件を満たせば返済免除)</h3>
+      <p>①を受ける方は、入学時に最大50万円、就職時に最大20万円を借りられます。資格を取って就職し、5年間働くと<b>返済が免除</b>されます。</p>
+    </div>
+    <p style="margin-top:24px">申請のタイミングや必要な書類は、自治体ごとに少しずつ違います。Toppaでは、受験の勉強と一緒に、こうした手続きのご相談にも乗っています。最新の制度の変更は<a href="/news/">お得情報</a>でお知らせしています。</p>
+  </div>
+</section>
+
+<section data-reveal>
+  <div class="wrap">
+    <div class="cta-box">
+      <p style="margin:0 0 6px;font-weight:700;font-size:20px">「私の場合はどうなる?」を一緒に確認しましょう</p>
+      <p style="margin:0 0 14px">給付金の相談も、勉強の相談も無料です。</p>
+      <a class="btn btn-line" href="https://lin.ee/PuUnLlX" rel="noopener" style="background:#fff;color:var(--green)">LINEで無料相談</a>
+      <a class="btn" href="tel:0963826761" style="background:#fff;color:var(--red)">📞 096-382-6761</a>
+    </div>
+  </div>
+</section>
+</main>
+<!--FOOTER-->
+<script src="/assets/sim.js" defer></script>
+</body>
+</html>

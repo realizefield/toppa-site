@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-label="イメージイラスト:子どもを見守りながら勉強するお母さん">
+<rect width="720" height="360" fill="#fdf1ef"/>
+<circle cx="560" cy="120" r="90" fill="#ffd9cf"/><circle cx="600" cy="80" r="26" fill="#ffc46b"/>
+<rect x="0" y="290" width="720" height="70" fill="#f3d9d2"/>
+<rect x="120" y="250" width="320" height="14" rx="5" fill="#c98b62"/><rect x="140" y="264" width="12" height="96" fill="#b07650"/><rect x="408" y="264" width="12" height="96" fill="#b07650"/>
+<path d="M200 360c0-60 18-100 60-108h34c42 8 60 48 60 108z" fill="#f05454"/>
+<circle cx="276" cy="196" r="34" fill="#f6c9a8"/><path d="M240 200c-4-36 16-56 38-56 24 0 42 18 36 56-6-20-18-30-36-30-20 0-32 10-38 30z" fill="#3b4560"/>
+<rect x="300" y="226" width="110" height="26" rx="3" fill="#fff" transform="rotate(-3 355 240)"/><path d="M312 238h80" stroke="#21a6f3" stroke-width="3"/>
+<path d="M500 360c0-40 12-70 40-74h20c28 4 40 34 40 74z" fill="#21a6f3"/><circle cx="550" cy="256" r="24" fill="#f6c9a8"/><path d="M526 256c-2-24 12-36 26-36 16 0 28 12 24 36-4-12-12-20-24-20-14 0-22 8-26 20z" fill="#5a3b2e"/>
+<g fill="#f7962b"><circle cx="80" cy="60" r="6"/><circle cx="660" cy="220" r="5"/></g><circle cx="140" cy="100" r="4" fill="#21a6f3"/>
+<text x="700" y="345" font-family="sans-serif" font-size="12" fill="#b9a29b" text-anchor="end">※イメージ</text>
+</svg>

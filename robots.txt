@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /kaiin/
+
+Sitemap: https://www.toppaonline.com/sitemap.xml
