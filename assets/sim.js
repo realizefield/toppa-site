@@ -28,7 +28,7 @@
       var shuryo = K.shuryo[taxKey];
       free += kunren + shuryo;
       rows.push(['① ' + K.name, '返済不要', yen(kunren + shuryo),
-        '月' + yen(m) + '(最後の' + last + 'か月は月' + yen(m + K.lastYearPlus) + ')× ' + months + 'か月 + 修了支援給付金 ' + yen(shuryo)]);
+        '月' + yen(m) + '(最後の' + last + 'か月は月' + yen(m + K.lastYearPlus) + ')× ' + months + 'か月 + 修了支援給付金 ' + yen(shuryo) + '。' + K.memo]);
       if (tax === 'unknown') notes.push('住民税がわからない場合は、課税世帯として少なめに計算しています。非課税世帯なら①は月10万円になります。');
     }
     var Q = D.shugaku, qm = Q.monthly[school][type], q = qm * months;
@@ -61,13 +61,13 @@
       + notes.map(function (n) { return '<p class="sim-notice">' + n + '</p>'; }).join('')
       + '<h3>申請・相談の窓口</h3><ul class="sim-madoguchi">'
       + D.madoguchi[area].map(function (m) { return '<li><b>' + m[0] + '</b><br>' + m[1] + '</li>'; }).join('')
-      + '</ul>';
+      + '</ul><p><a href="/soudan/" style="font-weight:700">相談窓口の一覧を見る →</a></p>';
     out.innerHTML = html;
   }
 
   fetch('/data/kyufukin.json').then(function (r) { return r.json(); }).then(function (d) {
     D = d;
-    document.getElementById('sim-note').textContent += '(' + d.updated.replace('-', '年') + '月時点の制度で計算)';
+    document.getElementById('sim-note').textContent += '(' + d.updated.replace('-', '年') + '月時点の制度で計算。出典:熊本市・熊本県の公式ページ)';
     form.addEventListener('change', calc);
     form.addEventListener('input', calc);
     calc();
