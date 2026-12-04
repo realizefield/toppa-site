@@ -202,3 +202,9 @@ a.card:hover,.course:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgb
   .slide-illust{display:none}
   .post h1{font-size:23px}
 }
+/* 教室・テキストの写真(実写) */
+.photo-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.photo-row figure{margin:0;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.photo-row img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.photo-row figcaption{font-size:14px;padding:8px 12px;color:#444}
+@media (max-width:760px){.photo-row{grid-template-columns:1fr 1fr;gap:10px}.photo-row figure:nth-child(3){grid-column:1/-1}}
