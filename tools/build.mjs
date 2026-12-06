@@ -89,6 +89,7 @@ const footer = `<footer>
       <li><a href="/chukou/">中学・高校生</a></li>
       <li><a href="/koumuin/">公務員</a></li>
       <li><a href="/gamba/">GAMBAシステム</a></li>
+      <li><a href="/hitorioya/">ひとり親家庭の支援制度</a></li>
       <li><a href="/kango/kyufukin/">給付金シミュレーター</a></li>
       <li><a href="/soudan/">相談窓口の一覧</a></li>
       <li><a href="/news/">お得情報</a></li>
