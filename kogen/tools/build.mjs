@@ -44,6 +44,52 @@ function rewrite(html) {
   return s;
 }
 
+
+// ---- Q&A を開閉式に（本文はHTMLのまま <details> に入れるので検索エンジンにも読まれます） ----
+function topBlocks(html) {
+  const out = []; let i = 0;
+  const re = /<(div|p|h[1-6]|span|details|a|ul|ol|table|img|section|br)\b[^>]*>/gi;
+  while (i < html.length) {
+    const ws = html.slice(i).match(/^\s+/); if (ws) { i += ws[0].length; continue; }
+    if (html[i] !== '<') { const j = html.indexOf('<', i); const e = j < 0 ? html.length : j; out.push(html.slice(i, e)); i = e; continue; }
+    re.lastIndex = i; const m = re.exec(html);
+    if (!m || m.index !== i) { const j = html.indexOf('>', i) + 1; out.push(html.slice(i, j)); i = j; continue; }
+    const tag = m[1].toLowerCase();
+    if (tag === 'img' || tag === 'br' || m[0].endsWith('/>')) { out.push(m[0]); i += m[0].length; continue; }
+    const open = new RegExp(`<${tag}\\b`, 'gi'), close = new RegExp(`</${tag}>`, 'gi');
+    let depth = 0, k = i, end = -1;
+    const all = new RegExp(`<${tag}\\b[^>]*>|</${tag}>`, 'gi'); all.lastIndex = i; let t;
+    while ((t = all.exec(html))) { if (t[0][1] === '/') depth--; else depth++; if (depth === 0) { end = all.lastIndex; break; } }
+    if (end < 0) end = html.length;
+    out.push(html.slice(i, end)); i = end;
+  }
+  return out;
+}
+const isMark = (b, L) => b.trim() === `<p>${L}</p>` ? 'p' : new RegExp(`^<div class="row"><div class="col"><p>${L}</p></div><div class="col">`).test(b.trim()) ? 'row' : '';
+const rowBody = (b) => b.trim().replace(/^<div class="row"><div class="col"><p>[QA]<\/p><\/div><div class="col">/, '').replace(/<\/div><\/div>$/, '');
+function accordion(html) {
+  return html.replace(/(<section class="sec">\n)([\s\S]*?)(\n<\/section>)/g, (all, a, body, z) => {
+    if (!/<p>Q<\/p>/.test(body)) return all;
+    const bl = topBlocks(body); const res = []; let n = 0;
+    for (let i = 0; i < bl.length; i++) {
+      const q = isMark(bl[i], 'Q');
+      if (!q) { res.push(bl[i]); continue; }
+      let qhtml, j;
+      if (q === 'row') { qhtml = rowBody(bl[i]); j = i + 1; } else { qhtml = bl[i + 1] || ''; j = i + 2; }
+      const am = bl[j] ? isMark(bl[j], 'A') : '';
+      if (!am) { res.push(bl[i]); continue; }
+      const ans = [];
+      if (am === 'row') { ans.push(rowBody(bl[j])); j++; } else { j++; }
+      while (j < bl.length && !isMark(bl[j], 'Q') && !isMark(bl[j], 'A') && !/^<(span id|h1|h2|div class="emb|div class="row")/.test(bl[j].trim())) { ans.push(bl[j]); j++; }
+      if (am === 'p' && !ans.length) { res.push(bl[i]); continue; }
+      const qt = qhtml.replace(/<\/?(h[1-6]|p)>/g, ' ').replace(/<br>/g, '').trim();
+      res.push(`<details class="qa-item"><summary>${qt}</summary><div>${ans.join('')}</div></details>`);
+      n++; i = j - 1;
+    }
+    return a + res.join('\n') + z;
+  });
+}
+
 // ---- 部品 ----
 const NAV = [
   ['/college', '大学受験部'], ['/online', 'オンライン塾'], ['/tsushinsei', '通信制高校生'], ['/government', '公務員受験部'],
@@ -281,14 +327,12 @@ for (const [url, meta] of Object.entries(pages)) {
     frag += '\n<span id="contact" class="anc"></span>';
   }
   if (meta.form) frag = frag.replace('<!--form-->', formHtml(meta.form)).replace(/<!--form-->/g, '');
-  frag = rewrite(frag);
+  frag = accordion(rewrite(frag));
   const jsonld = [];
-  if (meta.faq) {
+  {
     const qa = [];
-    const re = /<p>Q<\/p>(?:<\/div><div class="col">)?\s*<h[23]>([\s\S]*?)<\/h[23]>[\s\S]*?<p>A<\/p>\s*<p>([\s\S]*?)<\/p>/g;
-    let m;
-    while ((m = re.exec(frag))) if (strip(m[1]) && strip(m[2])) qa.push({ '@type': 'Question', name: strip(m[1]), acceptedAnswer: { '@type': 'Answer', text: strip(m[2]) } });
-    if (qa.length) jsonld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: qa });
+    for (const m of frag.matchAll(/<details class="qa-item"><summary>([\s\S]*?)<\/summary><div>([\s\S]*?)<\/div><\/details>/g)) if (strip(m[1]) && strip(m[2])) qa.push({ '@type': 'Question', name: strip(m[1]), acceptedAnswer: { '@type': 'Answer', text: strip(m[2]) } });
+    if (meta.faq && qa.length) jsonld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: qa });
   }
   out(url, page({ url, title: meta.title, description: meta.description, body: `<div class="page page-${meta.src}">\n${frag}\n</div>`, noindex: meta.noindex, crumbs: meta.crumb ? [[url, meta.crumb]] : null, jsonld }));
   if (!meta.nosite) sitemap.push(url);
@@ -344,7 +388,7 @@ const today = new Date().toISOString().slice(0, 10);
 const lastmod = Object.fromEntries([...goukaku, ...news].map((p) => [p.url, p.date]));
 fs.writeFileSync(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap.map((u) => `<url><loc>${SITE}${u === '/' ? '/' : u}</loc><lastmod>${lastmod[u] || today}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
-fs.writeFileSync(path.join(DIST, '_redirects'), ['/online https://online.kogenyobikou.jp/ 301', '/online/ https://online.kogenyobikou.jp/ 301'].join('\n') + '\n');
+fs.writeFileSync(path.join(DIST, '_redirects'), ['/online https://online.kogenyobikou.jp/ 301', '/online/ https://online.kogenyobikou.jp/ 301', '/tsushin /tsushinsei 301'].join('\n') + '\n');
 // 試験公開（*.pages.dev）では検索エンジンに載せない。本番ドメインには影響しません。
 fs.writeFileSync(path.join(DIST, '_headers'), `https://:project.pages.dev/*\n  X-Robots-Tag: noindex\nhttps://:version.:project.pages.dev/*\n  X-Robots-Tag: noindex\n/assets/*\n  Cache-Control: public, max-age=604800\n`);
 console.log(`pages ${Object.keys(pages).length} + goukaku ${goukaku.length} + news ${news.length}; sitemap ${sitemap.length} URLs`);

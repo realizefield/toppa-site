@@ -17,7 +17,7 @@ a{color:var(--blue)}
 .hd-cta{margin-left:auto;display:flex;gap:8px;align-items:center}
 .hd-cta .tel{font-weight:800;color:var(--navy);text-decoration:none;font-size:18px;margin-right:6px}
 .hd-cta .tel::before{content:"☎ ";color:var(--accent)}
-.menu-btn{display:none;background:none;border:0;width:48px;height:44px;position:relative;cursor:pointer}
+.menu-btn{display:none;background:none;border:0;width:56px;white-space:nowrap;height:44px;position:relative;cursor:pointer}
 .menu-btn span{display:block;width:24px;height:2px;background:var(--navy);margin:5px auto;transition:.2s}
 .menu-btn em{font-style:normal;font-size:9px;color:var(--navy);display:block}
 .gnav{border-top:1px solid var(--line)}

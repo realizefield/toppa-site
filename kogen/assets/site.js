@@ -41,21 +41,4 @@
     document.querySelectorAll('.chip[data-y]').forEach(function(c){c.onclick=function(){y=c.dataset.y;apply()}});
     apply();
   }
-  // よくある質問を開閉式に（本文はHTMLにそのまま残し、表示だけ切り替え）
-  document.querySelectorAll('.page-qa .sec, #qa ~ *, .qa-zone').forEach(function(){});
-  var qs=document.querySelectorAll('.page-qa p');
-  qs.forEach(function(p){
-    if(p.textContent.trim()!=='Q'||!p.isConnected)return;
-    var row=p.closest('.row'),start=row||p,q=row?row.querySelector('.col:last-child'):p.nextElementSibling;
-    if(!q)return;
-    var a=start.nextElementSibling;
-    if(!a||a.textContent.trim()!=='A')return;
-    var ans=[],el=a.nextElementSibling;
-    while(el&&!(el.textContent.trim()==='Q'||(el.classList.contains('row')&&el.querySelector('.col')&&el.querySelector('.col').textContent.trim()==='Q'))&&!/^H[12]$/.test(el.tagName)&&!(el.tagName==='P'&&el.nextElementSibling&&el.nextElementSibling.classList&&el.nextElementSibling.classList.contains('row')&&ans.length)){ans.push(el);el=el.nextElementSibling;if(ans.length>8)break}
-    var d=document.createElement('details');d.className='qa-item';
-    var s=document.createElement('summary');s.innerHTML=(row?q.innerHTML:q.outerHTML);d.appendChild(s);
-    var box=document.createElement('div');ans.forEach(function(x){box.appendChild(x)});d.appendChild(box);
-    start.parentNode.insertBefore(d,start);
-    start.remove();if(!row)q.remove();a.remove();
-  });
 })();
