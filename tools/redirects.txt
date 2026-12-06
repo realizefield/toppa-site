@@ -1,7 +1,8 @@
 # 旧Wix URL → 新URL(301リダイレクト)。記事(/post/...)は content/posts の old: から自動で追加されます。
 # /kango → /kango/ のような末尾スラッシュの補完は Cloudflare Pages が自動で行うので書かない(書くとループの恐れ)
 /toppa設立趣意書より /about/shuishi/
-/toppa活動実績 /about/jisseki/
+/toppa活動実績 /about/
+/about/jisseki/ /about/
 /blog/categories/* /blog/
 /_files/ugd/8846d7_76b5aa6c77c1426da901ce5b4a703258.pdf /about/docs/r3-jigyou.pdf
 /_files/ugd/8846d7_6c0cefb3d6094c3eb70d96f17a1285ef.pdf /about/docs/r2-jigyou.pdf
