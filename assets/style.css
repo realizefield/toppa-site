@@ -219,3 +219,6 @@ a.card:hover,.course:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgb
   .slide-photo{width:100%;opacity:.22;-webkit-mask-image:none;mask-image:none}
   .page-hero.has-photo::after{width:100%;opacity:.15;-webkit-mask-image:none;mask-image:none}
 }
+/* タグ風リスト(公務員ページなど) */
+ul.chips{list-style:none;padding:0;margin:12px 0;display:flex;flex-wrap:wrap;gap:8px}
+ul.chips li{border:1px solid #c9c3f2;background:#fff;color:#3b3296;border-radius:999px;padding:5px 14px;font-size:14px}
