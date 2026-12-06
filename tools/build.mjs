@@ -9,7 +9,7 @@ import path from 'node:path';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const OUT = path.join(ROOT, 'dist');
 const SITE = 'https://www.toppaonline.com';
-const SKIP = new Set(['dist', 'tools', 'content', '_previews', 'node_modules', '.git', '.github', 'README.md', 'docs', '.pages.yml', 'package.json', 'functions']);
+const SKIP = new Set(['dist', 'tools', 'content', '_previews', 'node_modules', '.git', '.github', 'README.md', 'docs', '.pages.yml', 'package.json', 'functions', 'kogen']);
 
 const CATS = {
   blog:  { dir: 'blog',  name: 'ブログ',          lead: 'Toppa・江原予備校からのお知らせや、勉強・受験に役立つ情報をお届けします。' },

@@ -1,0 +1,415 @@
+<section class="sec">
+<div class="emb emb-963e12">
+<style>.emb-963e12{
+  --blue: #0288d1;
+  --blue-light: #e1f5fe;
+  --blue-mid: #29b6f6;
+  --orange: #ff8f00;
+  --orange-light: #fff8e1;
+  --green: #26a69a;
+  --green-light: #e0f2f1;
+  --dark: #01579b;
+  --text: #37474f;
+  --muted: #78909c;
+  --white: #fff;
+  --gray: #f0faff;
+}
+.emb-963e12 *{ margin:0; padding:0; box-sizing:border-box; }
+.emb-963e12{ font-family:'Noto Sans JP',sans-serif; color:var(--text); background:var(--white); line-height:1.8; font-size:15px; }
+.emb-963e12 nav{ position:sticky; top:0; z-index:100; background:rgba(255,255,255,0.97); border-bottom:1px solid #b3e5fc; padding:12px 20px; display:flex; align-items:center; justify-content:space-between; box-shadow:0 2px 12px rgba(2,136,209,0.08); }
+.emb-963e12 .nav-logo{ font-size:15px; font-weight:900; color:var(--dark); text-decoration:none; }
+.emb-963e12 .nav-logo span{ color:var(--orange); }
+.emb-963e12 .nav-cta{ background:linear-gradient(135deg,var(--orange),#ffca28); color:#fff; font-size:13px; font-weight:700; padding:9px 20px; border-radius:50px; text-decoration:none; box-shadow:0 3px 12px rgba(255,143,0,0.3); }
+.emb-963e12 .hero{ background:linear-gradient(135deg, #01579b 0%, #0288d1 50%, #29b6f6 100%); padding:70px 20px 60px; text-align:center; position:relative; overflow:hidden; }
+.emb-963e12 .hero::before{ content:''; position:absolute; top:-60px; right:-60px; width:300px; height:300px; background:rgba(255,255,255,0.05); border-radius:50%; }
+.emb-963e12 .hero-badge{ display:inline-block; background:rgba(255,255,255,0.2); border:1px solid rgba(255,255,255,0.4); color:#fff; font-size:12px; font-weight:700; padding:5px 16px; border-radius:50px; margin-bottom:20px; letter-spacing:0.08em; }
+.emb-963e12 .hero h1{ font-size:clamp(28px,5vw,52px); font-weight:900; color:#fff; line-height:1.35; margin-bottom:16px; }
+.emb-963e12 .hero h1 em{ color:#fff176; font-style:normal; }
+.emb-963e12 .hero-sub{ font-size:clamp(13px,2vw,16px); color:rgba(255,255,255,0.9); margin-bottom:36px; line-height:2; }
+.emb-963e12 .hero-price{ display:inline-block; background:rgba(255,255,255,0.15); border:2px solid rgba(255,255,255,0.5); border-radius:16px; padding:20px 40px; margin-bottom:36px; }
+.emb-963e12 .hero-price .label{ font-size:12px; color:rgba(255,255,255,0.8); margin-bottom:4px; }
+.emb-963e12 .hero-price .amount{ font-size:clamp(40px,7vw,72px); font-weight:900; color:#fff176; line-height:1; }
+.emb-963e12 .hero-price .unit{ font-size:18px; color:#fff; }
+.emb-963e12 .hero-price .note{ font-size:11px; color:rgba(255,255,255,0.7); margin-top:6px; }
+.emb-963e12 .hero-btns{ display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+.emb-963e12 .btn-main{ background:linear-gradient(135deg,var(--orange),#ffca28); color:#fff; padding:16px 40px; border-radius:50px; font-weight:700; font-size:15px; text-decoration:none; box-shadow:0 8px 24px rgba(255,143,0,0.4); }
+.emb-963e12 .btn-line{ background:linear-gradient(135deg,#00b900,#00e000); color:#fff; padding:16px 40px; border-radius:50px; font-weight:700; font-size:15px; text-decoration:none; box-shadow:0 8px 24px rgba(0,185,0,0.3); }
+.emb-963e12 .compare-section{ background:var(--gray); padding:72px 20px; }
+.emb-963e12 .section-label{ text-align:center; font-size:11px; font-weight:700; letter-spacing:0.15em; color:var(--blue); text-transform:uppercase; margin-bottom:10px; }
+.emb-963e12 .section-title{ text-align:center; font-size:clamp(20px,4vw,28px); font-weight:900; color:var(--dark); margin-bottom:40px; line-height:1.5; }
+.emb-963e12 .compare-wrap{ max-width:760px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.emb-963e12 .compare-card{ border-radius:16px; padding:28px 24px; }
+.emb-963e12 .compare-card.other{ background:#fff; border:1px solid #e0e0e0; }
+.emb-963e12 .compare-card.kogen{ background:linear-gradient(135deg,var(--dark),var(--blue)); color:#fff; box-shadow:0 8px 28px rgba(2,136,209,0.25); }
+.emb-963e12 .compare-card .card-title{ font-size:14px; font-weight:900; margin-bottom:18px; padding-bottom:12px; border-bottom:1px solid rgba(255,255,255,0.2); }
+.emb-963e12 .compare-card.other .card-title{ border-bottom-color:#eee; color:var(--muted); }
+.emb-963e12 .compare-item{ display:flex; align-items:flex-start; gap:10px; margin-bottom:12px; font-size:13.5px; line-height:1.7; }
+.emb-963e12 .compare-item .icon{ font-size:16px; flex-shrink:0; margin-top:2px; }
+.emb-963e12 .compare-card.kogen .price-big{ font-size:clamp(32px,5vw,48px); font-weight:900; color:#fff176; margin:16px 0 4px; line-height:1; }
+.emb-963e12 .compare-card.other .price-big{ font-size:clamp(32px,5vw,48px); font-weight:900; color:#ef5350; margin:16px 0 4px; line-height:1; }
+.emb-963e12 .compare-card .price-label{ font-size:11px; opacity:0.8; }
+@media(max-width:560px){.emb-963e12 .compare-wrap{ grid-template-columns:1fr; }}
+.emb-963e12 .flow-section{ padding:72px 20px; max-width:800px; margin:0 auto; }
+.emb-963e12 .flow-steps{ display:flex; flex-direction:column; gap:0; }
+.emb-963e12 .flow-step{ display:grid; grid-template-columns:60px 1fr; gap:20px; align-items:flex-start; position:relative; padding-bottom:32px; }
+.emb-963e12 .flow-step:last-child{ padding-bottom:0; }
+.emb-963e12 .flow-step:not(:last-child)::after{ content:''; position:absolute; left:29px; top:60px; width:2px; height:calc(100% - 60px); background:linear-gradient(to bottom,var(--blue-mid),var(--blue-light)); }
+.emb-963e12 .step-num{ width:60px; height:60px; border-radius:50%; background:linear-gradient(135deg,var(--dark),var(--blue-mid)); color:#fff; font-size:22px; font-weight:900; display:flex; align-items:center; justify-content:center; flex-shrink:0; box-shadow:0 4px 16px rgba(2,136,209,0.3); }
+.emb-963e12 .step-body{ padding-top:8px; }
+.emb-963e12 .step-tag{ display:inline-block; background:var(--blue-light); color:var(--dark); font-size:11px; font-weight:700; padding:3px 12px; border-radius:50px; margin-bottom:8px; }
+.emb-963e12 .step-title{ font-size:17px; font-weight:900; color:var(--dark); margin-bottom:6px; }
+.emb-963e12 .step-desc{ font-size:13.5px; color:var(--text); line-height:1.8; }
+.emb-963e12 .step-gamba{ background:linear-gradient(135deg,var(--orange),#ffca28); color:#fff; border-radius:12px; padding:12px 16px; margin-top:10px; font-size:13px; font-weight:700; }
+.emb-963e12 .subjects-section{ background:var(--gray); padding:72px 20px; }
+.emb-963e12 .subjects-inner{ max-width:880px; margin:0 auto; }
+.emb-963e12 .subjects-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:16px; }
+.emb-963e12 .subject-card{ background:#fff; border-radius:16px; padding:24px 20px; text-align:center; border-top:4px solid var(--blue); box-shadow:0 2px 12px rgba(2,136,209,0.07); }
+.emb-963e12 .subject-card:nth-child(2){ border-top-color:var(--orange); }
+.emb-963e12 .subject-card:nth-child(3){ border-top-color:var(--green); }
+.emb-963e12 .subject-card:nth-child(4){ border-top-color:#ab47bc; }
+.emb-963e12 .subject-icon{ font-size:36px; margin-bottom:10px; display:block; }
+.emb-963e12 .subject-name{ font-size:16px; font-weight:900; color:var(--dark); margin-bottom:8px; }
+.emb-963e12 .subject-how{ font-size:12.5px; color:var(--muted); line-height:1.7; }
+.emb-963e12 .subject-badge{ display:inline-block; margin-top:10px; padding:4px 12px; border-radius:50px; font-size:11px; font-weight:700; }
+.emb-963e12 .badge-blue{ background:var(--blue-light); color:var(--dark); }
+.emb-963e12 .badge-orange{ background:var(--orange-light); color:var(--orange); }
+.emb-963e12 .gamba-section{ padding:72px 20px; max-width:800px; margin:0 auto; text-align:center; }
+.emb-963e12 .gamba-box{ background:linear-gradient(135deg,var(--dark),var(--blue-mid)); border-radius:24px; padding:48px 36px; color:#fff; box-shadow:0 12px 40px rgba(2,136,209,0.25); }
+.emb-963e12 .gamba-title{ font-size:clamp(22px,4vw,32px); font-weight:900; margin-bottom:16px; }
+.emb-963e12 .gamba-title span{ color:#fff176; }
+.emb-963e12 .gamba-desc{ font-size:14.5px; line-height:2.1; opacity:0.93; margin-bottom:28px; }
+.emb-963e12 .gamba-features{ display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:14px; text-align:left; }
+.emb-963e12 .gamba-feat{ background:rgba(255,255,255,0.12); border-radius:12px; padding:16px; font-size:13px; line-height:1.7; }
+.emb-963e12 .gamba-feat strong{ display:block; font-size:14px; margin-bottom:4px; color:#fff176; }
+.emb-963e12 .price-section{ background:var(--gray); padding:72px 20px; }
+.emb-963e12 .price-inner{ max-width:680px; margin:0 auto; }
+.emb-963e12 .price-card-main{ background:linear-gradient(135deg,var(--dark),var(--blue)); border-radius:24px; padding:44px 36px; text-align:center; color:#fff; box-shadow:0 12px 40px rgba(2,136,209,0.25); margin-bottom:20px; }
+.emb-963e12 .price-card-main .price-name{ font-size:16px; font-weight:700; opacity:0.9; margin-bottom:8px; }
+.emb-963e12 .price-card-main .price-num{ font-size:clamp(52px,10vw,88px); font-weight:900; color:#fff176; line-height:1; }
+.emb-963e12 .price-card-main .price-unit{ font-size:20px; color:#fff; }
+.emb-963e12 .price-card-main .price-detail{ font-size:13px; opacity:0.8; margin-top:10px; line-height:1.9; }
+.emb-963e12 .price-note-box{ background:#fff; border-radius:16px; padding:24px; border-left:4px solid var(--orange); font-size:13.5px; line-height:2; }
+.emb-963e12 .price-note-box strong{ color:var(--dark); }
+.emb-963e12 .schedule-section{ padding:72px 20px; max-width:720px; margin:0 auto; }
+.emb-963e12 .schedule-box{ background:#fff; border-radius:16px; overflow:hidden; box-shadow:0 4px 20px rgba(2,136,209,0.08); }
+.emb-963e12 .schedule-header{ background:linear-gradient(135deg,var(--dark),var(--blue)); color:#fff; padding:20px 28px; font-size:16px; font-weight:900; }
+.emb-963e12 .schedule-body{ padding:24px 28px; }
+.emb-963e12 .schedule-row{ display:flex; gap:16px; align-items:flex-start; padding:14px 0; border-bottom:1px solid #e1f5fe; font-size:14px; }
+.emb-963e12 .schedule-row:last-child{ border-bottom:none; }
+.emb-963e12 .schedule-row .s-label{ font-weight:700; color:var(--dark); min-width:80px; flex-shrink:0; }
+.emb-963e12 .schedule-row .s-val{ color:var(--text); line-height:1.7; }
+.emb-963e12 .target-section{ background:var(--gray); padding:72px 20px; }
+.emb-963e12 .target-inner{ max-width:760px; margin:0 auto; }
+.emb-963e12 .target-list{ display:flex; flex-direction:column; gap:12px; }
+.emb-963e12 .target-item{ background:#fff; border-radius:12px; padding:18px 24px; display:flex; align-items:center; gap:16px; border-left:4px solid var(--blue); font-weight:500; font-size:14.5px; box-shadow:0 2px 8px rgba(2,136,209,0.06); line-height:1.7; }
+.emb-963e12 .target-item .t-icon{ font-size:24px; flex-shrink:0; }
+.emb-963e12 .cta-section{ background:linear-gradient(135deg,#e1f5fe,#b3e5fc,#e0f7fa); padding:72px 20px; text-align:center; }
+.emb-963e12 .cta-section h2{ font-size:clamp(20px,4vw,28px); font-weight:900; color:var(--dark); margin-bottom:12px; line-height:1.5; }
+.emb-963e12 .cta-section p{ color:var(--muted); margin-bottom:32px; font-size:14px; line-height:1.9; }
+.emb-963e12 .cta-btns{ display:flex; flex-direction:column; gap:14px; align-items:center; }
+.emb-963e12 .cta-btn{ display:inline-block; padding:18px 52px; border-radius:50px; font-weight:700; font-size:16px; text-decoration:none; min-width:280px; }
+.emb-963e12 .cta-btn.orange{ background:linear-gradient(135deg,var(--orange),#ffca28); color:#fff; box-shadow:0 10px 30px rgba(255,143,0,0.3); }
+.emb-963e12 .cta-btn.green{ background:linear-gradient(135deg,#00b900,#00e000); color:#fff; box-shadow:0 10px 30px rgba(0,185,0,0.25); }
+.emb-963e12 .cta-contact{ margin-top:24px; font-size:14px; color:var(--text); }
+.emb-963e12 .cta-contact a{ color:var(--dark); font-weight:700; text-decoration:none; }
+.emb-963e12 footer{ background:#01579b; color:#fff; padding:40px 20px; text-align:center; font-size:13px; line-height:2; opacity:0.9; }
+.emb-963e12 footer a{ color:#fff176; text-decoration:none; }</style>
+<nav>
+  <a href="https://kogenyobikou.jp" class="nav-logo">江原<span>予備校</span></a>
+  <a href="#contact" class="nav-cta">無料相談はこちら</a>
+</nav>
+
+
+<section class="hero">
+  <span class="hero-badge">📅 2026年 夏期講習　受付中</span>
+  <h1>夏期講習、<em>週2日で</em><br>全科目。</h1>
+  <p class="hero-sub">英数は講師が丁寧に指導。理科・社会はポイント10分＋AIで完全習得。<br>大手の半額以下の費用で、本物の学力をつける夏。</p>
+  <div class="hero-price">
+    <div class="label">受講料（12日間・全科目）</div>
+    <div class="amount">22,400<span class="unit">円〜</span></div>
+    <div class="note">中1・2生 22,400円 ／ 中3生 26,400円 ／ 高1・2生 24,900円 ／ 高3生 26,400円（税込）</div>
+  </div>
+  <div class="hero-btns">
+    <a href="#contact" class="btn-main">📝 申し込む・相談する</a>
+    <a href="#contact" class="btn-line">💬 LINEで相談する</a>
+  </div>
+</section>
+
+
+<section class="compare-section">
+  <p class="section-label">Why Kogen</p>
+  <h2 class="section-title">大手と江原、何が違うのか。</h2>
+  <div class="compare-wrap">
+    <div class="compare-card other">
+      <div class="card-title">❌ 大手の夏期講習</div>
+      <div class="compare-item"><span class="icon">💸</span>科目数に応じて費用がかさむ仕組み</div>
+      <div class="compare-item"><span class="icon">🏫</span>毎日通塾が前提。部活・体調との両立が大変</div>
+      <div class="compare-item"><span class="icon">👥</span>集団授業でわからないところを聞きにくい</div>
+      <div class="compare-item"><span class="icon">⏰</span>科目ごとに何コマも受講して費用がかさむ</div>
+      <div class="price-big">35,000円〜</div>
+      <div class="price-label">中学生・複数科目受講の場合</div>
+    </div>
+    <div class="compare-card kogen">
+      <div class="card-title">✅ 江原予備校の夏期講習</div>
+      <div class="compare-item"><span class="icon">✨</span>週2日の指導＋GAMBAで全科目をカバー</div>
+      <div class="compare-item"><span class="icon">🏠</span>オンライン（ZOOM）対応。どこからでも受講可</div>
+      <div class="compare-item"><span class="icon">👨‍🏫</span>35年の指導経験。一人ひとりのペースに合わせる</div>
+      <div class="compare-item"><span class="icon">🤖</span>AIシステムGAMBAが自宅学習を完全サポート</div>
+      <div class="price-big">22,400円〜</div>
+      <div class="price-label">中1・2生／12日間・全科目・税込</div>
+    </div>
+  </div>
+</section>
+
+
+<section class="flow-section">
+  <p class="section-label">How it works</p>
+  <h2 class="section-title">週2日でどうやって<br>全科目カバーするのか。</h2>
+  <div class="flow-steps">
+    <div class="flow-step">
+      <div class="step-num">1</div>
+      <div class="step-body">
+        <span class="step-tag">英語・数学</span>
+        <div class="step-title">講師が丁寧に個別指導</div>
+        <div class="step-desc">つまずきのポイントを見つけて、わかるまで一緒に解きます。35年の指導経験から生まれたオリジナルテキストを使用。基礎が不安な生徒も安心して取り組めます。</div>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="step-num">2</div>
+      <div class="step-body">
+        <span class="step-tag">理科・社会</span>
+        <div class="step-title">講師の解説×テキスト×GAMBAで計算と記憶</div>
+        <div class="step-desc">講師がテキストをもとに単元の核心を解説。「ここさえわかれば解ける」というポイントを押さえたら、GAMBAで計算力と記憶を定着させます。</div>
+        <div class="step-gamba">🤖 GAMBAへバトンタッチ → 自分のペースで問題演習・定着</div>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="step-num">3</div>
+      <div class="step-body">
+        <span class="step-tag">指導日以外の毎日</span>
+        <div class="step-title">GAMBAで自宅学習</div>
+        <div class="step-desc">スマホ・タブレットからいつでも取り組めるAI学習システム「GAMBA」。問題を解いて、わからなければ解説を読んで、また解く。自分のペースで全科目の学習が進みます。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="subjects-section">
+  <p class="section-label">Subjects</p>
+  <h2 class="section-title">対応科目</h2>
+  <div class="subjects-inner">
+    <div class="subjects-grid">
+      <div class="subject-card">
+        <span class="subject-icon">📐</span>
+        <div class="subject-name">数学</div>
+        <div class="subject-how">講師が個別指導。基礎計算から図形・関数まで対応。</div>
+        <span class="subject-badge badge-blue">講師指導</span>
+      </div>
+      <div class="subject-card">
+        <span class="subject-icon">🔤</span>
+        <div class="subject-name">英語</div>
+        <div class="subject-how">中学英語の基礎から丁寧に。文法・読解・単語をカバー。</div>
+        <span class="subject-badge badge-blue">講師指導</span>
+      </div>
+      <div class="subject-card">
+        <span class="subject-icon">🔬</span>
+        <div class="subject-name">理科</div>
+        <div class="subject-how">10分でポイント解説→GAMBAで問題演習・定着。</div>
+        <span class="subject-badge badge-orange">10分＋GAMBA</span>
+      </div>
+      <div class="subject-card">
+        <span class="subject-icon">🌏</span>
+        <div class="subject-name">社会</div>
+        <div class="subject-how">10分でポイント解説→GAMBAで問題演習・定着。</div>
+        <span class="subject-badge badge-orange">10分＋GAMBA</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section style="padding:72px 20px;max-width:800px;margin:0 auto;">
+  <p class="section-label">Our Method</p>
+  <h2 class="section-title">「完全個別指導」と「GAMBAシステム」<br>それぞれの長所を組み合わせた指導を行っています。</h2>
+  <div style="background:#fff;border-radius:20px;padding:36px;box-shadow:0 4px 20px rgba(2,136,209,0.08);font-size:14.5px;line-height:2.2;color:var(--text);">
+    <p style="margin-bottom:20px;">一般的な「個別指導」は、生徒の学習状況に合わせた指導ができる点で優れた指導方法です。しかし、生徒の講師への依存度が高まりやすく、また長時間にわたる指導はできません。</p>
+    <p style="margin-bottom:20px;">江原予備校では、生徒が自ら考え、自ら解く力を育てることを最優先にしています。講師が教えすぎることなく、生徒自身が「解ける」という体験を積み重ねることが本当の学力につながります。</p>
+    <div style="background:linear-gradient(135deg,var(--dark),var(--blue));color:#fff;border-radius:16px;padding:28px 30px;margin:28px 0;">
+      <div style="font-size:16px;font-weight:900;margin-bottom:14px;color:#fff176;">江原予備校が選んだ答え</div>
+      <p style="line-height:2.1;opacity:0.95;">完全個別指導とGAMBAシステム、それぞれの長所を組み合わせた指導で生徒のみなさんを合格へと導きます。講師が要点を個別に指導し、あとはGAMBAで自分のペースで定着させる。この組み合わせが、依存せず・あきらめず・自分で学べる力を育てます。</p>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px;">
+      <div style="background:var(--blue-light);border-radius:12px;padding:20px;border-left:4px solid var(--blue);">
+        <div style="font-weight:900;color:var(--dark);margin-bottom:8px;">✅ 個別指導の長所</div>
+        <div style="font-size:13px;line-height:1.9;">生徒一人ひとりの理解度に合わせて指導。わからないところをその場で解決できます。</div>
+      </div>
+      <div style="background:var(--orange-light);border-radius:12px;padding:20px;border-left:4px solid var(--orange);">
+        <div style="font-weight:900;color:var(--dark);margin-bottom:8px;">✅ GAMBAの長所</div>
+        <div style="font-size:13px;line-height:1.9;">自分のペースで何度でも繰り返せる。講師への依存度を下げ、自立した学習習慣を育てます。</div>
+      </div>
+    </div>
+  </div>
+</section>
+<section style="background:var(--gray);padding:72px 20px;">
+  <div style="max-width:800px;margin:0 auto;">
+    <p class="section-label">Our Philosophy</p>
+    <h2 class="section-title">『考える力』を伸ばし<br>『解ける力』を育てます。</h2>
+    <div style="background:#fff;border-radius:20px;padding:36px;box-shadow:0 4px 20px rgba(2,136,209,0.08);font-size:14.5px;line-height:2.2;color:var(--text);">
+      <p style="margin-bottom:18px;">まず生徒は個々の時間割に従って学習を進めます。そして各教科の担当講師が、机間を巡視し個別指導します。このような指導形態を取ることで、生徒のみなさんは分からない所を・分からない時に質問することができます。</p>
+      <p style="margin-bottom:24px;">教えすぎは『考える力』が伸びません。問題を解き答えを出すのは、生徒自身だからです。</p>
+      <div style="background:linear-gradient(135deg,var(--dark),var(--blue));color:#fff;border-radius:16px;padding:28px 30px;">
+        <p style="font-size:16px;font-weight:900;color:#fff176;margin-bottom:12px;">江原予備校の使命</p>
+        <p style="line-height:2.1;opacity:0.95;">理解させるのではなく、『解ける力』を育ててあげること。これが私たちの使命です。</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="gamba-section">
+  <p class="section-label">AI System</p>
+  <h2 class="section-title">GAMBAとは何か。</h2>
+  <div class="gamba-box">
+    <div class="gamba-title">江原予備校が35年かけて作った<br><span>テキスト×AIの学習システム</span></div>
+    <div class="gamba-desc">
+      GAMBAは市販のAIツールではありません。35年の指導経験から生まれた、江原予備校オリジナルのシステムです。不登校・学習困難・高校中退の生徒たちと向き合い続けてきた経験から生まれたテキストをベースに、「わからない」を放置しない、自分のペースで進められる学習環境を実現しました。
+    </div>
+    <div class="gamba-features">
+      <div class="gamba-feat"><strong>📱 スマホで使える</strong>自宅でも外出先でも、いつでもどこでも学習できます。</div>
+      <div class="gamba-feat"><strong>🎯 基礎から対応</strong>小学校レベルの基礎から始めることができます。</div>
+      <div class="gamba-feat"><strong>💬 質問サポート</strong>わからないところはLINE・ZOOMで講師に質問できます。</div>
+      <div class="gamba-feat"><strong>📊 全科目対応</strong>英数理社国、必要な科目をすべてカバーします。</div>
+    </div>
+  </div>
+</section>
+
+
+<section class="price-section">
+  <p class="section-label">Pricing</p>
+  <h2 class="section-title">料金（税込・12日間）</h2>
+  <div class="price-inner" style="max-width:760px;">
+    <div style="background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 4px 20px rgba(2,136,209,0.10);margin-bottom:20px;">
+      <div style="background:linear-gradient(135deg,var(--dark),var(--blue));color:#fff;padding:18px 28px;font-size:15px;font-weight:900;">
+        📅 受講期間：7月22日（水）〜 8月28日（金）　計12日間
+      </div>
+      <div style="overflow-x:auto;">
+        <table style="width:100%;border-collapse:collapse;min-width:480px;">
+          <thead>
+            <tr style="background:var(--blue-light);">
+              <th style="padding:14px 16px;text-align:left;font-size:13px;color:var(--dark);font-weight:900;border-bottom:2px solid #b3e5fc;">対象</th>
+              <th style="padding:14px 16px;text-align:center;font-size:13px;color:var(--dark);font-weight:900;border-bottom:2px solid #b3e5fc;">時間・曜日</th>
+              <th style="padding:14px 16px;text-align:center;font-size:13px;color:var(--dark);font-weight:900;border-bottom:2px solid #b3e5fc;">週2回</th>
+              <th style="padding:14px 16px;text-align:right;font-size:13px;color:var(--dark);font-weight:900;border-bottom:2px solid #b3e5fc;">受講料（税込）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid #e1f5fe;">
+              <td style="padding:16px;font-weight:700;color:var(--dark);">中学1・2年生</td>
+              <td style="padding:16px;text-align:center;font-size:13px;color:var(--muted);"></td>
+              <td style="padding:16px;text-align:center;font-size:13px;">×3時間</td>
+              <td style="padding:16px;text-align:right;font-size:20px;font-weight:900;color:var(--blue);">22,400<span style="font-size:12px;font-weight:400;">円</span></td>
+            </tr>
+            <tr style="border-bottom:1px solid #e1f5fe;background:#fafffe;">
+              <td style="padding:16px;font-weight:700;color:var(--dark);">中学3年生</td>
+              <td style="padding:16px;text-align:center;font-size:13px;color:var(--muted);"></td>
+              <td style="padding:16px;text-align:center;font-size:13px;">×3時間</td>
+              <td style="padding:16px;text-align:right;font-size:20px;font-weight:900;color:var(--blue);">26,400<span style="font-size:12px;font-weight:400;">円</span></td>
+            </tr>
+            <tr style="border-bottom:1px solid #e1f5fe;">
+              <td style="padding:16px;font-weight:700;color:var(--dark);">高校1・2年生</td>
+              <td style="padding:16px;text-align:center;font-size:13px;color:var(--muted);"></td>
+              <td style="padding:16px;text-align:center;font-size:13px;">×3時間</td>
+              <td style="padding:16px;text-align:right;font-size:20px;font-weight:900;color:var(--blue);">24,900<span style="font-size:12px;font-weight:400;">円</span></td>
+            </tr>
+            <tr style="background:#fafffe;">
+              <td style="padding:16px;font-weight:700;color:var(--dark);">高校3年生</td>
+              <td style="padding:16px;text-align:center;font-size:13px;color:var(--muted);"></td>
+              <td style="padding:16px;text-align:center;font-size:13px;">×3時間</td>
+              <td style="padding:16px;text-align:right;font-size:20px;font-weight:900;color:var(--blue);">26,400<span style="font-size:12px;font-weight:400;">円</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="price-note-box">
+      <strong>📌 注意事項・お得な情報</strong><br>
+      ・毎週、受講曜日は変更できます。部活やご家庭の事情にも柔軟に対応します。<br>
+      ・表記時間以外の希望もお気軽にご相談ください。<br>
+      ・タブレットが必要です。お持ちでない方は貸与します。<br>
+      ・<strong>ひとり親家庭の方は割引あり。</strong>お気軽にご相談ください。<br>
+      ・夏期講習以外の通常受講も特別価格があります。
+    </div>
+  </div>
+</section>
+
+
+<section class="schedule-section">
+  <p class="section-label">Schedule</p>
+  <h2 class="section-title">日程・対象</h2>
+  <div class="schedule-box">
+    <div class="schedule-header">📅 夏期講習2026　概要</div>
+    <div class="schedule-body">
+      <div class="schedule-row">
+        <div class="s-label">期間</div>
+        <div class="s-val">2026年7月22日（水）〜 8月28日（金）<br><small>計12日間</small></div>
+      </div>
+      <div class="schedule-row">
+        <div class="s-label">対象</div>
+        <div class="s-val">中学生・高校生<br>（不登校・通信制・学習困難の方も歓迎）</div>
+      </div>
+      <div class="schedule-row">
+        <div class="s-label">指導日</div>
+        <div class="s-val">週2日（対面 or ZOOM、曜日はご相談）</div>
+      </div>
+      <div class="schedule-row">
+        <div class="s-label">科目</div>
+        <div class="s-val">英語・数学（講師指導）＋理科・社会（講師の解説×GAMBAシステム）</div>
+      </div>
+      <div class="schedule-row">
+        <div class="s-label">場所</div>
+        <div class="s-val">江原予備校（熊本市中央区水前寺3-1-3）<br>またはZOOMオンライン（全国対応）</div>
+      </div>
+      <div class="schedule-row">
+        <div class="s-label">定員</div>
+        <div class="s-val">若干名（先着順）</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="target-section">
+  <p class="section-label">For you</p>
+  <h2 class="section-title">こんな方におすすめです</h2>
+  <div class="target-inner">
+    <div class="target-list">
+      <div class="target-item"><span class="t-icon">📉</span>2学期に向けて苦手科目をなんとかしたい</div>
+      <div class="target-item"><span class="t-icon">🏠</span>外出が難しい、または遠方でオンラインを希望する</div>
+      <div class="target-item"><span class="t-icon">💰</span>費用を抑えながらしっかり学習したい</div>
+      <div class="target-item"><span class="t-icon">📚</span>基礎から丁寧にやり直したい</div>
+      <div class="target-item"><span class="t-icon">🌸</span>不登校・通信制・学習困難でも安心して学べる環境がほしい</div>
+      <div class="target-item"><span class="t-icon">🤝</span>大人数の集団授業より、自分のペースで学びたい</div>
+    </div>
+  </div>
+</section>
+
+
+<section class="cta-section" id="contact">
+  <h2>まずは、気軽に相談してください。</h2>
+  <p>費用・日程・科目など、何でもお気軽にどうぞ。<br>無料でご相談をお受けしています。</p>
+  <div class="cta-btns">
+    <a href="tel:0963826761" class="cta-btn orange">📞 電話で相談する（096-382-6761）</a>
+    <a href="https://line.me/R/ti/p/@735itfta" class="cta-btn green">💬 LINEで相談する</a>
+  </div>
+  <div class="cta-contact">
+    受付時間：月・木 10:00〜22:00 ／ 金 10:00〜17:00<br>
+    <a href="https://kogenyobikou.jp">江原予備校ホームページ</a>　〒862-0950 熊本市中央区水前寺3-1-3
+  </div>
+</section>
+
+<footer>
+  江原予備校 夏期講習2026<br>
+  〒862-0950 熊本市中央区水前寺3-1-3　TEL: <a href="tel:0963826761">096-382-6761</a><br>
+  <a href="https://kogenyobikou.jp">江原予備校</a>　／　<a href="https://kogen-online.com">江原オンライン塾</a>　／　<a href="https://kouninbegin.com">高認通信講座</a>
+</footer>
+</div>
+</section>

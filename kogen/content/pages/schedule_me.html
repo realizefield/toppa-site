@@ -1,0 +1,582 @@
+<section class="sec">
+<div class="emb emb-90cbd6">
+<style>.emb-90cbd6{--green-dark:#085041;--green-mid:#0F6E56;--green-light:#1D9E75;--green-pale:#E1F5EE;--green-faint:#F0FAF6;--accent:#E8593C;--accent-pale:#FEF0EC;--text-dark:#1A1A1A;--text-mid:#444;--text-light:#777;--border:#D0EAE3;--white:#FFFFFF;--bg:#F7FDFB;}
+.emb-90cbd6 *, .emb-90cbd6 *::before, .emb-90cbd6 *::after{box-sizing:border-box;margin:0;padding:0;}
+.emb-90cbd6{font-family:'Noto Sans JP',sans-serif;background:var(--bg);color:var(--text-dark);line-height:1.8;}
+.emb-90cbd6 .page-header{background:linear-gradient(135deg,var(--green-dark) 0%,var(--green-mid) 60%,var(--green-light) 100%);padding:60px 24px 48px;text-align:center;position:relative;overflow:hidden;}
+.emb-90cbd6 .page-header::before{content:'';position:absolute;inset:0;}
+.emb-90cbd6 .page-header .badge{display:inline-block;background:rgba(255,255,255,0.2);color:#fff;font-size:12px;font-weight:700;letter-spacing:0.1em;padding:4px 16px;border-radius:20px;margin-bottom:16px;border:1px solid rgba(255,255,255,0.3);}
+.emb-90cbd6 .page-header h1{font-family:'Noto Serif JP',serif;font-size:clamp(22px,4vw,36px);color:#fff;font-weight:700;line-height:1.4;margin-bottom:12px;position:relative;}
+.emb-90cbd6 .page-header .subtitle{color:rgba(255,255,255,0.85);font-size:14px;position:relative;}
+.emb-90cbd6 .page-header .update{display:inline-block;margin-top:20px;background:rgba(255,255,255,0.15);color:rgba(255,255,255,0.9);font-size:12px;padding:6px 20px;border-radius:20px;position:relative;}
+.emb-90cbd6 .container{max-width:960px;margin:0 auto;padding:0 20px;}
+.emb-90cbd6 .notice{background:var(--accent-pale);border-left:4px solid var(--accent);padding:16px 20px;margin:32px 20px;border-radius:0 8px 8px 0;font-size:13px;color:#7A2D1A;line-height:1.8;}
+@media (min-width:1000px){.emb-90cbd6 .notice{margin-left:auto;margin-right:auto;max-width:960px;}}
+.emb-90cbd6 .section{padding:48px 20px;}
+.emb-90cbd6 .section-title{font-family:'Noto Serif JP',serif;font-size:clamp(18px,3vw,24px);color:var(--green-dark);font-weight:700;margin-bottom:8px;display:flex;align-items:center;gap:12px;}
+.emb-90cbd6 .section-title::before{content:'';display:block;width:4px;height:1.4em;background:linear-gradient(to bottom,var(--green-light),var(--green-dark));border-radius:2px;flex-shrink:0;}
+.emb-90cbd6 .section-note{font-size:12px;color:var(--text-light);margin-bottom:24px;padding-left:16px;}
+.emb-90cbd6 .point-box{background:var(--green-pale);border:1px solid var(--border);border-radius:12px;padding:24px 28px;margin-bottom:40px;}
+.emb-90cbd6 .point-box h3{font-size:15px;font-weight:700;color:var(--green-dark);margin-bottom:14px;display:flex;align-items:center;gap:8px;}
+.emb-90cbd6 .point-box h3::before{content:'✦';color:var(--green-light);}
+.emb-90cbd6 .point-list{list-style:none;display:flex;flex-direction:column;gap:8px;}
+.emb-90cbd6 .point-list li{font-size:14px;color:var(--green-dark);padding-left:20px;position:relative;line-height:1.7;}
+.emb-90cbd6 .point-list li::before{content:'▶';position:absolute;left:0;color:var(--green-light);font-size:10px;top:5px;}
+.emb-90cbd6 .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:12px;box-shadow:0 2px 16px rgba(8,80,65,0.08);margin-bottom:12px;}
+.emb-90cbd6 .compare-table{width:100%;min-width:600px;border-collapse:collapse;font-size:13px;background:var(--white);}
+.emb-90cbd6 .compare-table thead tr{background:var(--green-dark);}
+.emb-90cbd6 .compare-table thead th{color:#fff;font-weight:700;padding:14px 12px;text-align:center;white-space:nowrap;font-size:12px;letter-spacing:0.05em;border-right:1px solid rgba(255,255,255,0.15);}
+.emb-90cbd6 .compare-table thead th:last-child{border-right:none;}
+.emb-90cbd6 .compare-table tbody tr:nth-child(even){background:var(--green-faint);}
+.emb-90cbd6 .compare-table tbody tr:hover{background:var(--green-pale);transition:background 0.15s;}
+.emb-90cbd6 .compare-table td{word-break:break-word;overflow-wrap:break-word;padding:14px 12px;border-bottom:1px solid var(--border);border-right:1px solid var(--border);vertical-align:middle;line-height:1.6;}
+.emb-90cbd6 .compare-table td:last-child{border-right:none;}
+.emb-90cbd6 .compare-table .school-name{font-weight:700;color:var(--green-dark);font-size:13px;}
+.emb-90cbd6 .compare-table .school-type{text-align:center;}
+.emb-90cbd6 .compare-table .fee-cell{text-align:center;font-size:12px;}
+.emb-90cbd6 .compare-table .dorm-cell{text-align:center;}
+.emb-90cbd6 .diff-badge{display:inline-block;padding:3px 10px;border-radius:20px;font-size:11px;font-weight:700;white-space:nowrap;}
+.emb-90cbd6 .diff-high{background:#FCEBEB;color:#A32D2D;}
+.emb-90cbd6 .diff-mid-high{background:#FAEEDA;color:#854F0B;}
+.emb-90cbd6 .diff-mid{background:#FAEEDA;color:#854F0B;}
+.emb-90cbd6 .diff-low{background:#EAF3DE;color:#27500A;}
+.emb-90cbd6 .dorm-yes{color:var(--green-dark);font-weight:700;font-size:12px;}
+.emb-90cbd6 .dorm-no{color:var(--text-light);font-size:12px;}
+.emb-90cbd6 .school-cards{display:flex;flex-direction:column;gap:20px;}
+.emb-90cbd6 .school-card{background:var(--white);border-radius:12px;border:1px solid var(--border);overflow:hidden;box-shadow:0 2px 8px rgba(8,80,65,0.05);}
+.emb-90cbd6 .school-card-header{background:linear-gradient(135deg,var(--green-dark),var(--green-mid));padding:16px 20px;display:flex;align-items:center;gap:12px;}
+.emb-90cbd6 .school-num{background:rgba(255,255,255,0.2);color:#fff;font-size:13px;font-weight:700;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.emb-90cbd6 .school-card-header h3{color:#fff;font-size:15px;font-weight:700;flex:1;}
+.emb-90cbd6 .school-card-header .diff-badge{flex-shrink:0;}
+.emb-90cbd6 .school-card-body{padding:20px;display:flex;flex-direction:column;gap:16px;}
+.emb-90cbd6 .info-row{display:grid;grid-template-columns:110px 1fr;gap:8px 16px;font-size:13px;}
+.emb-90cbd6 .info-label{font-weight:700;color:var(--green-mid);padding-top:2px;}
+.emb-90cbd6 .info-value{overflow-wrap:break-word;word-break:break-word;color:var(--text-dark);line-height:1.7;}
+.emb-90cbd6 .info-value ul{list-style:none;padding:0;}
+.emb-90cbd6 .info-value ul li{padding-left:14px;position:relative;margin-bottom:4px;}
+.emb-90cbd6 .info-value ul li::before{content:'・';position:absolute;left:0;color:var(--green-light);}
+.emb-90cbd6 .highlight-box{background:var(--green-faint);border-left:3px solid var(--green-light);padding:10px 14px;border-radius:0 6px 6px 0;font-size:12px;color:var(--green-dark);line-height:1.7;}
+.emb-90cbd6 .support-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:24px;}
+.emb-90cbd6 .support-card{background:var(--white);border:1px solid var(--border);border-radius:10px;padding:20px;}
+.emb-90cbd6 .support-card h4{font-size:14px;font-weight:700;color:var(--green-dark);margin-bottom:8px;display:flex;align-items:flex-start;gap:8px;}
+.emb-90cbd6 .support-card h4 .icon{background:var(--green-pale);color:var(--green-dark);font-size:14px;width:28px;height:28px;border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.emb-90cbd6 .support-card p{font-size:13px;color:var(--text-mid);line-height:1.7;}
+.emb-90cbd6 .warn-box{background:var(--accent-pale);border:1px solid #F0C4B8;border-left:4px solid var(--accent);border-radius:0 8px 8px 0;padding:16px 20px;margin-top:20px;font-size:13px;color:#7A2D1A;line-height:1.8;}
+.emb-90cbd6 .situation-table{width:100%;border-collapse:collapse;font-size:13px;background:var(--white);border-radius:10px;overflow:hidden;box-shadow:0 2px 12px rgba(8,80,65,0.07);}
+.emb-90cbd6 .situation-table thead tr{background:var(--green-dark);}
+.emb-90cbd6 .situation-table thead th{color:#fff;font-weight:700;padding:14px 16px;text-align:left;font-size:12px;letter-spacing:0.05em;}
+.emb-90cbd6 .situation-table tbody tr:nth-child(even){background:var(--green-faint);}
+.emb-90cbd6 .situation-table tbody tr:hover{background:var(--green-pale);transition:background 0.15s;}
+.emb-90cbd6 .situation-table td{word-break:break-word;overflow-wrap:break-word;padding:14px 16px;border-bottom:1px solid var(--border);line-height:1.6;vertical-align:middle;}
+.emb-90cbd6 .situation-table .school-rec{font-weight:700;color:var(--green-dark);}
+.emb-90cbd6 .cta-section{padding:48px 20px;}
+.emb-90cbd6 .cta-box{background:linear-gradient(135deg,var(--green-dark) 0%,var(--green-mid) 100%);border-radius:16px;padding:40px 32px;text-align:center;position:relative;overflow:hidden;max-width:960px;margin:0 auto;}
+.emb-90cbd6 .cta-box::before{content:'';position:absolute;top:-40px;right:-40px;width:200px;height:200px;border-radius:50%;background:rgba(255,255,255,0.05);}
+.emb-90cbd6 .cta-box h2{font-family:'Noto Serif JP',serif;font-size:clamp(18px,3vw,24px);color:#fff;font-weight:700;margin-bottom:12px;position:relative;}
+.emb-90cbd6 .cta-box p{color:rgba(255,255,255,0.88);font-size:14px;line-height:1.9;margin-bottom:28px;position:relative;}
+.emb-90cbd6 .cta-btn{display:inline-block;background:#fff;color:var(--green-dark);font-weight:700;font-size:15px;padding:14px 40px;border-radius:50px;text-decoration:none;position:relative;transition:transform 0.2s,box-shadow 0.2s;box-shadow:0 4px 20px rgba(0,0,0,0.15);}
+.emb-90cbd6 .cta-btn:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(0,0,0,0.2);}
+.emb-90cbd6 .cta-btn::after{content:' →';}
+.emb-90cbd6 .footnote{text-align:center;font-size:12px;color:var(--text-light);padding:24px 20px 48px;line-height:1.9;}
+@media (max-width:600px){.emb-90cbd6 .info-row{grid-template-columns:1fr;gap:4px;}
+.emb-90cbd6 .info-label{font-size:12px;color:var(--green-mid);}}
+.emb-90cbd6 .point-list li{overflow-wrap:break-word;word-break:break-word;}
+.emb-90cbd6 .highlight-box{overflow-wrap:break-word;word-break:break-word;}
+.emb-90cbd6 .school-card-header h3{word-break:break-word;}
+@media(max-width:540px){.emb-90cbd6 .compare-table{min-width:unset;font-size:11px;}
+.emb-90cbd6 .compare-table th, .emb-90cbd6 .compare-table td{padding:8px 5px;}
+.emb-90cbd6 .compare-table .school-name{font-size:11px;}}</style>
+<div class="page-header">
+<div class="badge">令和9（2027）年度入試対応版</div>
+<h1>熊本県内 看護学校<br>入試情報【2027年度版】<br><span style="font-size:clamp(14px,2.5vw,20px);font-weight:500;opacity:0.9;">面接・小論文対策の考え方も掲載</span></h1>
+<p class="subtitle">全8校比較 ／ 受験日程・科目・学費・寮費・難易度</p>
+<span class="update">2026年10月更新｜江原予備校 看護受験部</span>
+</div>
+<div class="notice">
+⚠ 本ページは2026年10月時点の各校公式募集要項・公式サイトをもとに作成しています。学費・試験科目・日程は変更になる場合があります。受験の際は必ず各校の最新募集要項でご確認ください。九州中央リハの詳細は www.kcr.ac.jp/guideline/ でご確認ください。
+</div>
+<div style="background:#E8F5E9;border-left:4px solid #1D9E75;padding:16px 20px;margin:0 20px 24px;border-radius:0 8px 8px 0;font-size:13px;line-height:1.9;">
+<strong>📅 2026年10月現在の受付状況</strong><br>
+<span style="color:#A32D2D;">■ 受付終了（10月上旬まで）</span>：上天草（指定校・推薦・社会人）、熊本市医師会（推薦・社会人A）、熊本看護（推薦・社会人）、駅前リハA日程<br>
+<span style="color:#085041;font-weight:700;">■ まもなく受付開始・受付中</span>：熊本市医師会（一般前期11/15）、熊本看護（一般A 11/14）、駅前リハ（B日程11/14）、熊本労災（早期11/28）、国立病院機構（一般 R9.1/19）<br>
+今から準備を始めれば<strong>11月・1月の試験</strong>に十分間に合います。
+</div>
+<div class="container">
+<section class="section" style="padding-top:0;">
+<div class="point-box">
+<h3>受験前に知っておきたいポイント</h3>
+<ul class="point-list">
+<li>国立病院機構・熊本労災は一般入試で「国語・英語・数学」の3科目が必要です。</li>
+<li>熊本市医師会・上天草は「国語（現代文）＋面接」のみで受験できます。</li>
+<li>駅前リハ・九中リハは高校推薦・社会人入試で「面接のみ」。特待生制度（授業料全額奨励金）もあります。</li>
+<li>熊本看護専門学校は日程によって科目が異なります（A日程：数学または英語選択／B日程：小論文／C日程：書類選考＋面接のみ・筆記なし）。</li>
+<li>熊本労災は令和9年度より「社会人特別選抜」が新設されました（同一職場週30時間以上・2年以上勤務が条件）。</li>
+<li>熊本労災の共通試験は全国9校の労災看護学校と<strong>最大3校</strong>まで併願可能です。</li>
+<li>上天草は令和9年度より「一般C」「指定校推薦」区分が新設されました。</li>
+<li>専門実践教育訓練給付金は雇用保険の加入経験がある社会人のみが対象です。高校生・既卒生（高校卒業後そのまま受験する方）には適用されません。</li>
+</ul>
+</div>
+<h2 class="section-title">全8校 入試科目・学費・寮 比較表</h2>
+<p class="section-note">★ 熊本労災・熊本市医師会・上天草・駅前リハ・国立病院機構（一般・社会人）はR9年度要項確認済み。他校は江原予備校調べ。必ず各校最新要項でご確認ください。</p>
+<div class="table-wrap"><table class="compare-table"><thead><tr><th>学校名</th><th>種別</th><th>難易度</th><th>年間授業料</th><th>寮</th></tr></thead><tbody>
+<tr><td class="school-name">国立病院機構<br>熊本医療センター<br>附属看護学校</td><td class="school-type">国立</td><td><span class="diff-badge diff-high">高い</span></td><td class="fee-cell">年55万円<br>入学金20万円</td><td class="dorm-cell"><span class="dorm-no">なし</span></td></tr>
+<tr><td class="school-name">熊本市医師会<br>看護専門学校</td><td class="school-type">公的</td><td><span class="diff-badge diff-mid-high">中〜高</span></td><td class="fee-cell">要確認<br><small>修学支援対象校</small></td><td class="dorm-cell"><span class="dorm-no">なし</span></td></tr>
+<tr><td class="school-name">熊本看護専門学校</td><td class="school-type">私立</td><td><span class="diff-badge diff-low">低〜中</span></td><td class="fee-cell">年54万円<br>入学金20万円</td><td class="dorm-cell"><span class="dorm-no">なし</span></td></tr>
+<tr><td class="school-name">熊本駅前<br>看護リハビリ<br>テーション学院</td><td class="school-type">私立</td><td><span class="diff-badge diff-low">低〜中</span></td><td class="fee-cell">年84万円<br>入学金20万円</td><td class="dorm-cell"><span class="dorm-no">なし</span></td></tr>
+<tr><td class="school-name">九州中央<br>リハビリテーション学院</td><td class="school-type">私立</td><td><span class="diff-badge diff-low">低〜中</span></td><td class="fee-cell">年84万円<br>入学金20万円</td><td class="dorm-cell"><span class="dorm-no">なし</span></td></tr>
+<tr><td class="school-name">熊本労災<br>看護専門学校</td><td class="school-type">国立系</td><td><span class="diff-badge diff-mid">中</span></td><td class="fee-cell">年34万円<br>入学金18万円</td><td class="dorm-cell"><span class="dorm-yes">あり<br>（個室寮）</span></td></tr>
+<tr><td class="school-name">上天草<br>看護専門学校</td><td class="school-type">公立</td><td><span class="diff-badge diff-low">低〜中</span></td><td class="fee-cell">年29万円<br>入学金20万円</td><td class="dorm-cell"><span class="dorm-yes">あり</span></td></tr>
+<tr><td class="school-name">天草市立<br>本渡看護専門学校</td><td class="school-type">公立</td><td><span class="diff-badge diff-low">低〜中</span></td><td class="fee-cell">年24万円★最安<br>入学金20万円</td><td class="dorm-cell"><span class="dorm-yes">あり</span></td></tr>
+</tbody></table></div>
+<p class="section-note" style="margin-top:8px;">科目・日程の詳細は下の各校詳細をご覧ください。難易度目安：高い＝偏差値57　中〜高＝53〜55　中＝55　低〜中＝50〜53</p>
+</section>
+<section class="section" style="padding-top:0;">
+<h2 class="section-title">各校の入試詳細と特徴</h2>
+<p class="section-note">各校の特色・注意点をまとめました。入試日程は令和9（2027）年度対応版です。</p>
+<div class="school-cards">
+<div class="school-card">
+<div class="school-card-header">
+<span class="school-num">1</span>
+<h3>国立病院機構 熊本医療センター附属看護学校</h3>
+<span class="diff-badge diff-high">高い</span>
+</div>
+<div class="school-card-body">
+<div class="info-row">
+<span class="info-label">入試日程</span>
+<div class="info-value">
+<ul>
+<li>推薦（指定校・一般）：R8.10頃実施（推薦要項は別途請求）</li>
+<li>一般・社会人 出願期間：R8.11/25（水）〜R9.1/15（金）　WEB出願＋書類レターパックライト郵送必須</li>
+<li>一次試験：R9.1/19（火）　受付7:50〜8:20　一次合格発表：R9.2/1（月）</li>
+<li>二次試験（面接）：R9.2/12（金）　二次合格発表：R9.2/24（水）</li>
+</ul>
+</div>
+</div>
+<div class="info-row">
+<span class="info-label">一般入試科目</span>
+<div class="info-value">
+<ul>
+<li>一次：現代の国語・言語文化（近代以降）／ 英語コミュニケーションⅠ ／ 数学Ⅰ の3科目</li>
+<li>二次：面接のみ（一次合格者のみ受験可）</li>
+</ul>
+</div>
+</div>
+<div class="info-row">
+<span class="info-label">社会人入試科目</span>
+<div class="info-value">
+<ul>
+<li>一次（R9.1/19）：現代の国語・言語文化 ／ 英語コミュニケーションⅠ の2科目（数学なし）</li>
+<li>二次（R9.2/12）：面接のみ　※2年以上就業経験必須・専願</li>
+</ul>
+</div>
+</div>
+<div class="info-row">
+<span class="info-label">学費</span>
+<span class="info-value">入学金20万円・授業料55万円/年（4月・10月の2期分納）。1年次学習経費目安：約34万円（電子テキスト・iPad・ユニフォーム等）</span>
+</div>
+<div class="info-row">
+<span class="info-label">奨学金</span>
+<span class="info-value">日本学生支援機構・国立病院機構奨学金・熊本県修学資金など</span>
+</div>
+<div class="highlight-box">学生宿舎なし。桜町バスターミナルから徒歩約10分。WEB出願後に書類を必ず郵送（レターパックライト）する必要があります。出願手続きが複数ステップあるため早めに確認を。県内最難関のため、早期の3科目対策が必要です。</div>
+</div>
+</div>
+<div class="school-card">
+<div class="school-card-header">
+<span class="school-num">2</span>
+<h3>熊本市医師会 看護専門学校（第1看護学科）</h3>
+<span class="diff-badge diff-mid-high">中〜高</span>
+</div>
+<div class="school-card-body">
+<div class="info-row">
+<span class="info-label">推薦・社会人A</span>
+<span class="info-value">R8.10/4（日）　出願R8.9/8〜9/25　合格発表R8.10/9（金）　入学手続締切R8.10/20<br>科目：国語（古文・漢文除く）＋面接。推薦は評定平均3.4以上・高校長推薦が条件。</span>
+</div>
+<div class="info-row">
+<span class="info-label">一般前期・社会人B</span>
+<span class="info-value">R8.11/15（日）　出願R8.10/26〜11/6　合格発表R8.11/20（木）　入学手続締切R8.11/25<br>科目：国語（古文・漢文除く）＋面接</span>
+</div>
+<div class="info-row">
+<span class="info-label">一般後期・社会人C</span>
+<span class="info-value">R9.2/28（日）　出願R9.2/4〜2/19　合格発表R9.3/5（木）<br>科目：国語（古文・漢文除く）＋面接</span>
+</div>
+<div class="info-row">
+<span class="info-label">募集人員</span>
+<span class="info-value">70名（R9年度公式サイト確認済み）。指定校推薦あり（高校の進路部へ確認）</span>
+</div>
+<div class="highlight-box">高等教育修学支援新制度の対象校。低所得世帯の方は授業料減免の可能性があります。全日程とも「国語（古文・漢文除く）＋面接」のみで受験できるのが最大の特徴です。</div>
+</div>
+</div>
+<div class="school-card">
+<div class="school-card-header">
+<span class="school-num">3</span>
+<h3>熊本看護専門学校</h3>
+<span class="diff-badge diff-low">低〜中</span>
+</div>
+<div class="school-card-body">
+<div class="info-row">
+<span class="info-label">推薦・社会人</span>
+<span class="info-value">出願2026/9/16〜10/2　試験10/10（土）　合格発表10/20（火）　入学手続締切10/30（金）<br>公募推薦：評定3.2以上・専願。社会人：2年以上継続就業（アルバイト・パート除く）または大学等卒業者。いずれも書類選考＋個人面接。</span>
+</div>
+<div class="info-row">
+<span class="info-label">一般A（11/14）</span>
+<span class="info-value">出願2026/10/26〜11/6　合格発表11/26（木）　入学手続締切12/11（金）<br>科目：現代の国語・言語文化（古典除く）＋数学Ⅰまたは英語コミュニケーションⅠ選択＋個人面接（各50分）</span>
+</div>
+<div class="info-row">
+<span class="info-label">一般B（12/12）</span>
+<span class="info-value">出願2026/11/24〜12/4　合格発表12/22（火）　入学手続締切R9.1/8（金）<br>科目：現代の国語・言語文化（古典除く）＋小論文＋個人面接（各50分）</span>
+</div>
+<div class="info-row">
+<span class="info-label">一般C（2027/2/27）</span>
+<span class="info-value">出願2027/2/8〜2/19　合格発表3/5（金）　入学手続締切3/12（金）<br>★筆記試験なし。書類選考＋個人面接のみ。</span>
+</div>
+<div class="info-row">
+<span class="info-label">受験料・備考</span>
+<span class="info-value">受験料20,000円。オープンキャンパス参加で配布の半額券使用で10,000円に。合格発表はホームページ掲載＋文書通知（電話問い合わせ不可）。</span>
+</div>
+<div class="info-row">
+<span class="info-label">学費</span>
+<span class="info-value">入学金20万円。授業料年54万円・施設整備費年20万・実習費年10万・クラス費年4万。1年次合計64万円。3年間学費合計284万円。別途：電子教科書約18万円＋タブレット＋実習衣等約5.5万円。</span>
+</div>
+<div class="highlight-box">複数日程があるため、得意科目に合った日程を選べます。C日程（2月）は筆記なしで書類選考・面接のみなので、他校不合格後のチャレンジにも対応できます。</div>
+</div>
+</div>
+<div class="school-card">
+<div class="school-card-header">
+<span class="school-num">4</span>
+<h3>熊本駅前 看護リハビリテーション学院</h3>
+<span class="diff-badge diff-low">低〜中</span>
+</div>
+<div class="school-card-body">
+<div class="info-row">
+<span class="info-label">入試日程</span>
+<div class="info-value">
+<ul>
+<li>A日程（専願・特待選抜）：出願R8.10/1〜10/6　試験R8.10/10（土）　合格発表R8.10/16</li>
+<li>B日程（特待選抜）：出願R8.11/2〜11/9　試験R8.11/14（土）　合格発表R8.11/20</li>
+<li>C日程（特待選抜）：出願R8.11/30〜12/7　試験R8.12/12（土）　合格発表R8.12/18</li>
+<li>D日程（一般）：出願R9.1/12〜1/18　試験R9.1/23（土）　合格発表R9.1/29</li>
+<li>E日程（一般）：出願R9.1/29〜2/3　試験R9.2/9（火）　合格発表R9.2/12</li>
+<li>F日程（社会人・自己推薦）：出願R9.2/26〜3/3　試験R9.3/9（火）　合格発表R9.3/12</li>
+<li>チャレンジ試験（A〜C合格者対象）：出願R9.1/12〜1/18　試験R9.1/23（土）　→入学金全額免除</li>
+</ul>
+</div>
+</div>
+<div class="info-row">
+<span class="info-label">一般・特待科目</span>
+<span class="info-value">数学Ⅰ・数学A（場合の数と確率）＋現代の国語・言語文化（古文・漢文除く）＋個人面接（10分程度）</span>
+</div>
+<div class="info-row">
+<span class="info-label">高校推薦・社会人</span>
+<span class="info-value">面接のみ（社会人・自己推薦はF日程、出願時課題あり）</span>
+</div>
+<div class="info-row">
+<span class="info-label">特待生制度</span>
+<span class="info-value">A特待：授業料全額奨励金、B特待：授業料半額奨励金。A〜C日程（特待選抜）の成績で決定。</span>
+</div>
+<div class="highlight-box">社会人入試の合格者は入学金半額免除。医療・福祉分野の勤務経験＋推薦があれば入学金全額免除となります。6回の受験機会があり、繰り返し挑戦できます。</div>
+</div>
+</div>
+<div class="school-card">
+<div class="school-card-header">
+<span class="school-num">5</span>
+<h3>九州中央リハビリテーション学院（看護学科）</h3>
+<span class="diff-badge diff-low">低〜中</span>
+</div>
+<div class="school-card-body">
+<div class="info-row">
+<span class="info-label">入試区分</span>
+<span class="info-value">指定校推薦入試・公募推薦入試・一般選抜Ⅰ期（早期）・一般選抜Ⅱ期（特待生選抜含む）・社会人等入試。推薦合格者も一般選抜Ⅱ期の特待生試験を受験可能。</span>
+</div>
+<div class="info-row">
+<span class="info-label">⚠ 日程・科目</span>
+<span class="info-value">公式サイトへのアクセスがブロックされているため詳細日程・科目は公式要項で直接確認してください。<br>www.kcr.ac.jp/guideline/　TEL：096-322-2200</span>
+</div>
+<div class="info-row">
+<span class="info-label">特待生制度</span>
+<span class="info-value">一般選抜Ⅰ・Ⅱ期において学院が定める基準を満たした新入生は授業料を免除。</span>
+</div>
+<div class="info-row">
+<span class="info-label">学費</span>
+<span class="info-value">1年次初年度納入金104万円（入学金含む）。別途施設実習代・教科書代・実習服代等。</span>
+</div>
+<div class="highlight-box">駅前リハビリテーション学院とは別法人（学校法人立志学園）・別要項です。熊本市中央区本山に所在。詳細は必ず公式要項でご確認ください。</div>
+</div>
+</div>
+<div class="school-card">
+<div class="school-card-header">
+<span class="school-num">6</span>
+<h3>熊本労災 看護専門学校</h3>
+<span class="diff-badge diff-mid">中</span>
+</div>
+<div class="school-card-body">
+<div class="info-row">
+<span class="info-label">院長推薦（20名）</span>
+<span class="info-value">試験日R8.10/24（土）　合格発表R8.11/2（月）<br>対象病院（R9年度）：関東・浜松・神戸・山口・長崎・熊本労災・総合せき損センター（7病院）<br>推薦先病院で先に面接→合格者のみ本校で小論文・面接</span>
+</div>
+<div class="info-row">
+<span class="info-label">指定校推薦（10名）</span>
+<span class="info-value">出願R8.10/6〜10/15　試験R8.10/24（土）　合格発表R8.11/2（月）</span>
+</div>
+<div class="info-row">
+<span class="info-label">社会人特別選抜★新設</span>
+<span class="info-value">出願R8.10/6〜10/15　試験R8.10/24（土）　合格発表R8.11/2（月）<br>条件：同一職場週30時間以上かつ2年以上勤務・専願・卒業後全国労災病院への勤務確約</span>
+</div>
+<div class="info-row">
+<span class="info-label">早期（専願・10名）</span>
+<span class="info-value">出願R8.11/2〜11/13　試験R8.11/28（土）　合格発表R8.12/7（月）<br>科目：現代の国語・言語文化／数学Ⅰ・数学A／英語コミュニケーションⅠ・Ⅱ（3科目）＋面接</span>
+</div>
+<div class="info-row">
+<span class="info-label">共通（一般・10名）</span>
+<span class="info-value">出願R8.12/1〜R9.1/12　試験R9.1/21〜22　合格発表R9.1/29（金）<br>全国9校の労災看護学校と<strong>最大3校まで</strong>併願可（共通試験）<br>科目：3科目＋面接（早期と同じ）</span>
+</div>
+<div class="info-row">
+<span class="info-label">後期（専願・若干名）</span>
+<span class="info-value">出願R9.2/1〜2/26　試験R9.3/4（木）　合格発表R9.3/8（月）</span>
+</div>
+<div class="info-row">
+<span class="info-label">学費・寮</span>
+<span class="info-value">入学金18万円・授業料34万円/年。1年次総額約82万円（教科書・被服費・国試関係費含む）。校内に個室寮（不知火寮）あり。所在地：八代市竹原町1517-2</span>
+</div>
+<div class="highlight-box">学費が安く寮もあるため、県外から通う方にも人気の学校です。R9年度より社会人特別選抜が新設されました。全国の労災病院への就職・転任制度も充実しています。受験料は全試験共通10,400円。</div>
+</div>
+</div>
+<div class="school-card">
+<div class="school-card-header">
+<span class="school-num">7</span>
+<h3>上天草 看護専門学校</h3>
+<span class="diff-badge diff-low">低〜中</span>
+</div>
+<div class="school-card-body">
+<div class="info-row">
+<span class="info-label">指定校・高校推薦・社会人</span>
+<span class="info-value">出願R8.9/8〜9/25　試験R8.10/3（土）　合格発表R8.10/13（火）　入学手続R8.10/20まで<br>指定校：集団討論または面接のみ★新設区分。高校推薦：評定3.2以上・国語＋集団討論・面接。社会人：2年以上就業・市内2年勤務条件。</span>
+</div>
+<div class="info-row">
+<span class="info-label">専願・一般A</span>
+<span class="info-value">出願R8.10/27〜11/6　試験R8.11/14（土）　合格発表R8.11/24（火）　入学手続R8.12/1まで<br>会場：上天草校・くまもと森都心プラザ（2会場）<br>科目：現代の国語・言語文化（近代以降の文章）＋集団討論・面接（4〜6人グループ）</span>
+</div>
+<div class="info-row">
+<span class="info-label">一般B</span>
+<span class="info-value">出願R9.1/26〜2/5　試験R9.2/13（土）　合格発表R9.2/18（木）　入学手続R9.2/25まで</span>
+</div>
+<div class="info-row">
+<span class="info-label">一般C★新設</span>
+<span class="info-value">出願R9.2/22〜3/5　試験R9.3/8（月）　合格発表R9.3/10（水）　入学手続R9.3/16まで<br>※定員充足の場合は中止あり</span>
+</div>
+<div class="info-row">
+<span class="info-label">学費・寮</span>
+<span class="info-value">年間授業料29万円（市内居住者：17万円）、入学金20万円。1年次総額約82万円（市内：約79万円）。寮あり（詳細は学校へ）。受験料：10,000円。</span>
+</div>
+<div class="highlight-box">公立校で学費が安価です。全日程で集団討論（4〜6人グループ）があるため、グループ面接・討論の練習が必要です。R9年度より指定校推薦・一般Cが新設されました。</div>
+</div>
+</div>
+<div class="school-card">
+<div class="school-card-header">
+<span class="school-num">8</span>
+<h3>天草市立 本渡看護専門学校</h3>
+<span class="diff-badge diff-low">低〜中</span>
+</div>
+<div class="school-card-body">
+<div class="info-row">
+<span class="info-label">推薦・社会人（R8.11/2）</span>
+<div class="info-value">
+<ul>
+<li>指定校推薦・地域特別枠★新設（5名程度）：小論文（800字・60分）＋面接。評定3.6以上・専願・卒業後市内就職希望者が条件。地域特別枠は天草市内中学卒・天草市外高校在学者対象。</li>
+<li>社会人（3名程度）：小論文（800字・60分）＋面接。2年以上就業経験（アルバイト・家事専業も含む）・専願・市内就職希望者が条件。</li>
+<li>出願R8.9/25〜10/9（必着）　合格発表R8.11/16（金）　入学手続締切R8.11/30</li>
+</ul>
+</div>
+</div>
+<div class="info-row">
+<span class="info-label">一般A（20名・R8.12/5）</span>
+<span class="info-value">出願R8.10/30〜11/13（必着）　合格発表R8.12/18（金）　入学手続締切R9.1/8（金）<br>科目：国語総合（古文・漢文除く）・数学Ⅰ・コミュニケーション英語Ⅰ・Ⅱ（3科目・各50分）＋面接</span>
+</div>
+<div class="info-row">
+<span class="info-label">一般B（若干名・R9.1/30）</span>
+<span class="info-value">出願R9.1/5〜1/19（必着）　合格発表R9.2/12（金）　入学手続締切R9.2/26（金）<br>科目：国語総合（古文・漢文除く）・コミュニケーション英語Ⅰ・Ⅱ（2科目）＋面接　※定員充足時は中止</span>
+</div>
+<div class="info-row">
+<span class="info-label">学費</span>
+<span class="info-value">入学金20万円。授業料年24万円（4月・10月各12万円）。初年度総額約44万円★県内最安。テキスト・実習服等3年間約23万円。※タブレット（iPad 128GB以上推奨）各自準備必須。</span>
+</div>
+<div class="info-row">
+<span class="info-label">修学資金</span>
+<span class="info-value">①天草市看護師等修学資金（入学金上限30万・月額5万・市内就職で返還免除）②熊本県看護師等修学資金（月額3.2万・県内就職で返還免除・①との併用可）③JASSO奨学金④高等教育修学支援新制度（対象校）⑤専門実践教育訓練給付金（社会人・既卒者対象）</span>
+</div>
+<div class="highlight-box">県内で最も学費が安い公立校です。一般Aは3科目、一般Bは国語・英語の2科目です。社会人入試ではアルバイト・家事専業も就業経験に含まれます。タブレット（iPad）の準備が必要な点に注意。</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section" style="padding-top:0;">
+<h2 class="section-title">学費・経済支援について</h2>
+<div class="warn-box">
+<strong>【重要】専門実践教育訓練給付金は雇用保険の加入経験がある社会人のみが対象です。</strong><br>
+高校卒業後すぐに看護学校を受験する方（現役・既卒高校生）には適用されません。社会人の方はハローワークで事前申請が必要です。
+</div>
+<div class="support-grid">
+<div class="support-card">
+<h4><span class="icon">📚</span>日本学生支援機構（JASSO）奨学金</h4>
+<p>給付型・貸与型があり、多くの学校で利用できます。ひとり親家庭は優先的に給付型を受けられる場合があります。</p>
+</div>
+<div class="support-card">
+<h4><span class="icon">🏛</span>高等教育修学支援新制度</h4>
+<p>低所得世帯向けの授業料減免＋給付型奨学金。熊本市医師会看護専門学校・天草市立本渡看護専門学校が対象校です。</p>
+</div>
+<div class="support-card">
+<h4><span class="icon">🌿</span>熊本県看護師等修学資金</h4>
+<p>県内医療機関への就職を条件に修学中の費用を貸与します（月額3.2万円）。条件を満たせば返還免除になります。</p>
+</div>
+<div class="support-card">
+<h4><span class="icon">🏝</span>天草市看護師等修学資金</h4>
+<p>本渡看護専門学校生対象。入学金上限30万円・月額5万円貸与。天草市内医療機関就職で返還免除。熊本県修学資金との併用可。</p>
+</div>
+<div class="support-card">
+<h4><span class="icon">⭐</span>特待生制度（駅前リハ・九中リハ）</h4>
+<p>A特待：授業料全額奨励金、B特待：授業料半額奨励金。受験時の成績によって決定します。</p>
+</div>
+<div class="support-card">
+<h4><span class="icon">🏥</span>国立病院機構奨学金</h4>
+<p>同機構の病院への就職を前提とした奨学金制度があります。入学後に担当職員へご相談ください。</p>
+</div>
+<div class="support-card">
+<h4><span class="icon">💪</span>熊本労災 奨学金制度</h4>
+<p>奨学金と就職保証の組み合わせが充実しています。全国の労災病院への転任制度もあります。</p>
+</div>
+</div>
+</section>
+<section class="section" style="padding-top:0;">
+<h2 class="section-title">あなたの状況から志望校を選ぶ</h2>
+<div class="table-wrap">
+<table class="situation-table">
+<thead>
+<tr>
+<th>あなたの状況</th>
+<th>おすすめの学校</th>
+<th>入試のポイント</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>筆記は国語だけにしたい</td>
+<td class="school-rec">医師会・上天草</td>
+<td>国語（現代文）＋面接対策を徹底。上天草は集団討論（グループ討論）の練習も必要です</td>
+</tr>
+<tr>
+<td>難関校を狙いたい</td>
+<td class="school-rec">国立病院機構・熊本労災</td>
+<td>国語・英語・数学の3科目対策が必要。労災は全国9校との共通試験あり</td>
+</tr>
+<tr>
+<td>得意科目で勝負したい</td>
+<td class="school-rec">熊本看護（A日程）・駅前リハ・九中リハ・天草本渡</td>
+<td>数学または英語を選択可能。繰り返し受験で合格チャンスも</td>
+</tr>
+<tr>
+<td>推薦で早めに決めたい</td>
+<td class="school-rec">駅前リハ・九中リハ（高校推薦は面接のみ）</td>
+<td>面接・調査書中心の準備。A日程（10月）で最速決定が可能</td>
+</tr>
+<tr>
+<td>特待生制度を活用したい</td>
+<td class="school-rec">駅前リハ・九中リハ（A特待：授業料全額）</td>
+<td>数学Ⅰ・数学A＋国語の高得点を目指しましょう。A〜C日程（特待選抜）で決定</td>
+</tr>
+<tr>
+<td>学費をできるだけ抑えたい</td>
+<td class="school-rec">天草本渡（年24万）・上天草（年29万）</td>
+<td>公立校で修学支援制度も活用可。天草市の修学資金（月額5万）も活用できます</td>
+</tr>
+<tr>
+<td>寮に入りたい</td>
+<td class="school-rec">熊本労災（校内個室寮・不知火寮）</td>
+<td>国語・数学A・英語の3科目対策が必要。八代市にある点に注意</td>
+</tr>
+<tr>
+<td>社会人として受験したい</td>
+<td class="school-rec">熊本労災（社会人特別選抜・新設）・医師会・上天草・熊本看護</td>
+<td>各校とも就労年数条件あり。熊本労災は2年以上・週30H以上が必須。科目が少なく受験しやすい日程もあります</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+</div>
+  <section class="section" style="padding-top:0;">
+  <h2 class="section-title">面接・小論文対策｜江原予備校の考え方</h2>
+
+  <div style="background:#fff;border:1px solid var(--border);border-radius:12px;padding:28px 32px;margin-bottom:20px;box-shadow:0 2px 8px rgba(8,80,65,0.05);">
+    <p style="font-size:15px;font-weight:700;color:var(--green-dark);margin-bottom:16px;line-height:1.8;">
+      面接は、試験です。
+    </p>
+    <p style="font-size:14px;color:var(--text-mid);line-height:2;margin-bottom:20px;">
+      準備なしに高得点は取れません。<br>
+      「地域医療に貢献したいと思い、志望しました」——この言葉を、何人の受験生が口にするでしょうか。<br>
+      面接官はその言葉を、何度聞いてきたでしょうか。<br><br>
+      面接で問われているのは、<strong>あなたがこの学校に必要な人材かどうか</strong>です。<br>
+      そして、<strong>本当に覚悟があるかどうか</strong>です。
+    </p>
+
+    <div style="background:var(--green-faint);border-left:4px solid var(--green-light);padding:16px 20px;border-radius:0 8px 8px 0;margin-bottom:20px;">
+      <p style="font-size:14px;color:var(--green-dark);line-height:2;margin:0;">
+        「あなたにとって理想の看護師はどんな人ですか？」<br>
+        ——その答えに、あなた自身がなればいい。<br>
+        それを、自分の言葉で伝えられるかどうかが勝負です。
+      </p>
+    </div>
+
+    <p style="font-size:14px;color:var(--text-mid);line-height:2;margin-bottom:0;">
+      誇張は不要です。しかし、自分の経験・看護への適性・その学校を選んだ理由を、
+      具体的なエピソードとともに<strong>端的に、相手に伝わる言葉で</strong>組み立てることは、
+      準備と練習によって必ず磨けます。<br>
+      そのための指導を、江原予備校は行っています。
+    </p>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-bottom:20px;">
+    <div style="background:#fff;border:1px solid var(--border);border-radius:10px;padding:20px;">
+      <p style="font-size:13px;font-weight:700;color:var(--green-dark);margin-bottom:10px;">✦ 面接で差がつくポイント</p>
+      <ul style="list-style:none;font-size:13px;color:var(--text-mid);line-height:2;padding:0;">
+        <li>・その学校の理念・目指す看護師像を深く知る</li>
+        <li>・校長メッセージ・先輩の言葉からキーワードを拾う</li>
+        <li>・「なぜこの学校か」を具体的に言える</li>
+        <li>・自分の経験を看護と結びつけて話せる</li>
+        <li>・覚悟と熱意を、誇張なく言葉にできる</li>
+      </ul>
+    </div>
+    <div style="background:#fff;border:1px solid var(--border);border-radius:10px;padding:20px;">
+      <p style="font-size:13px;font-weight:700;color:var(--green-dark);margin-bottom:10px;">✦ 小論文で問われること</p>
+      <ul style="list-style:none;font-size:13px;color:var(--text-mid);line-height:2;padding:0;">
+        <li>・看護・医療・社会問題への自分なりの視点</li>
+        <li>・序論→本論→結論の構成を守れるか</li>
+        <li>・800字を制限内にまとめる練習</li>
+        <li>・「自分ならどう行動するか」まで書けるか</li>
+        <li>・読み手（面接官）が納得できる論理の流れ</li>
+      </ul>
+    </div>
+  </div>
+
+  <div style="background:var(--accent-pale);border:1px solid #F0C4B8;border-left:4px solid var(--accent);border-radius:0 8px 8px 0;padding:16px 20px;font-size:13px;color:#7A2D1A;line-height:1.9;">
+    <strong>面接・小論文対策のみのご相談も承っています。</strong><br>
+    熊本県内の看護学校・看護大学・公務員試験など、受験シーズンに入りました。
+    今から準備を始めることで、面接の質は確実に上がります。
+    まずは無料相談でご状況をお聞かせください。
+  </div>
+</section>
+<div class="cta-section">
+<div class="cta-box">
+<h2>江原予備校 看護受験部<br>無料個別相談受付中</h2>
+<p>
+「どの学校を受ければいい？」「数学は何まで必要？」<br>
+「社会人でも合格できる？」「推薦と一般どちらが有利？」<br>
+高校生・既卒生・社会人のご相談を広くお受けしています。<br>
+まずはお気軽にお問い合わせください。
+</p>
+<a href="/medical" class="cta-btn">無料相談はこちら</a>
+</div>
+</div>
+<p class="footnote">本ページは各校の公式募集要項・公式サイト（2026年10月時点）をもとに作成。学費・科目・日程は変更になる場合があります。必ず各校最新要項でご確認ください。</p>
+</div>
+</section>

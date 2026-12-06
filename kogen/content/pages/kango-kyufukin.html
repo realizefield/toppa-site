@@ -1,0 +1,336 @@
+<section class="sec">
+<div class="emb emb-ec4ad8">
+<style>@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@700&display=swap');
+    :root{
+      --primary: #1a5fa8;
+      --primary-light: #e8f1fb;
+      --accent: #e85d04;
+      --accent-light: #fff3ec;
+      --green: #2d8a4e;
+      --green-light: #eaf6ee;
+      --purple: #6b3fa0;
+      --purple-light: #f3eeff;
+      --text: #1a1a2e;
+      --text-light: #555;
+      --border: #e0e7f0;
+      --bg: #f7f9fc;
+    }
+.emb-ec4ad8 *{ box-sizing: border-box; margin: 0; padding: 0; }
+.emb-ec4ad8{ font-family: 'Noto Sans JP', sans-serif; color: var(--text); background: var(--bg); line-height: 1.8; font-size: 16px; }
+.emb-ec4ad8 .article-header{ background: linear-gradient(135deg, #1a5fa8 0%, #0d3b6e 100%); color: white; padding: 60px 20px 50px; text-align: center; }
+.emb-ec4ad8 .article-header .category{ display: inline-block; background: var(--accent); color: white; font-size: 13px; font-weight: 700; padding: 4px 16px; border-radius: 20px; margin-bottom: 20px; letter-spacing: 1px; }
+.emb-ec4ad8 .article-header h1{ font-family: 'Noto Serif JP', serif; font-size: clamp(20px, 4vw, 32px); line-height: 1.5; margin-bottom: 20px; max-width: 820px; margin-left: auto; margin-right: auto; }
+.emb-ec4ad8 .article-header .meta{ font-size: 13px; opacity: 0.8; }
+.emb-ec4ad8 .container{ max-width: 800px; margin: 0 auto; padding: 40px 20px 80px; }
+.emb-ec4ad8 .lead{ background: white; border-left: 5px solid var(--primary); padding: 24px 28px; border-radius: 0 8px 8px 0; margin-bottom: 40px; font-size: 17px; line-height: 1.9; box-shadow: 0 2px 12px rgba(26,95,168,0.08); }
+.emb-ec4ad8 .toc{ background: var(--primary-light); border: 1px solid #c5d9f0; border-radius: 12px; padding: 28px 32px; margin-bottom: 48px; }
+.emb-ec4ad8 .toc h2{ font-size: 16px; color: var(--primary); margin-bottom: 16px; border: none; padding: 0; }
+.emb-ec4ad8 .toc h2::before{ display: none; }
+.emb-ec4ad8 .toc ol{ padding-left: 20px; }
+.emb-ec4ad8 .toc li{ padding: 4px 0; font-size: 15px; }
+.emb-ec4ad8 .toc a{ color: var(--primary); text-decoration: none; }
+.emb-ec4ad8 .toc a:hover{ text-decoration: underline; }
+.emb-ec4ad8 .section{ background: white; border-radius: 16px; padding: 36px; margin-bottom: 32px; box-shadow: 0 2px 16px rgba(0,0,0,0.06); }
+.emb-ec4ad8 h2{ font-family: 'Noto Serif JP', serif; font-size: 22px; color: var(--primary); padding-bottom: 12px; border-bottom: 2px solid var(--primary-light); margin-bottom: 24px; display: flex; align-items: center; gap: 10px; }
+.emb-ec4ad8 h2::before{ content: ''; display: inline-block; width: 6px; height: 28px; background: var(--primary); border-radius: 3px; flex-shrink: 0; }
+.emb-ec4ad8 h3{ font-size: 18px; color: var(--text); margin: 28px 0 14px; padding-left: 14px; border-left: 4px solid var(--accent); }
+.emb-ec4ad8 p{ margin-bottom: 16px; }
+.emb-ec4ad8 .money-box{ background: linear-gradient(135deg, #fff3ec, #fff8f4); border: 2px solid var(--accent); border-radius: 12px; padding: 28px 32px; margin: 24px 0; text-align: center; }
+.emb-ec4ad8 .money-box .label{ font-size: 14px; color: var(--accent); font-weight: 700; margin-bottom: 8px; letter-spacing: 1px; }
+.emb-ec4ad8 .money-box .amount{ font-size: 52px; font-weight: 900; color: var(--accent); line-height: 1; margin-bottom: 8px; }
+.emb-ec4ad8 .money-box .note{ font-size: 14px; color: var(--text-light); }
+.emb-ec4ad8 .rate-table{ width: 100%; border-collapse: collapse; margin: 20px 0; }
+.emb-ec4ad8 .rate-table th{ background: var(--primary); color: white; padding: 12px 16px; text-align: left; font-size: 14px; }
+.emb-ec4ad8 .rate-table td{ padding: 14px 16px; border-bottom: 1px solid var(--border); font-size: 15px; }
+.emb-ec4ad8 .rate-table tr:last-child td{ border-bottom: none; }
+.emb-ec4ad8 .rate-table tr:nth-child(even) td{ background: #f8fafd; }
+.emb-ec4ad8 .rate-badge{ display: inline-block; background: var(--accent); color: white; font-weight: 700; padding: 3px 12px; border-radius: 20px; font-size: 15px; }
+.emb-ec4ad8 .rate-badge.green{ background: var(--green); }
+.emb-ec4ad8 .rate-badge.gold{ background: #c27c0e; }
+.emb-ec4ad8 .check-list{ list-style: none; padding: 0; }
+.emb-ec4ad8 .check-list li{ display: flex; align-items: flex-start; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--border); font-size: 15px; }
+.emb-ec4ad8 .check-list li:last-child{ border-bottom: none; }
+.emb-ec4ad8 .check-list li::before{ content: '✅'; font-size: 18px; flex-shrink: 0; margin-top: 2px; }
+.emb-ec4ad8 .school-category{ margin-bottom: 32px; }
+.emb-ec4ad8 .school-category-title{ background: var(--primary); color: white; font-weight: 700; font-size: 15px; padding: 10px 20px; border-radius: 8px 8px 0 0; margin-bottom: 0; }
+.emb-ec4ad8 .school-list{ border: 2px solid var(--primary); border-top: none; border-radius: 0 0 8px 8px; overflow: hidden; }
+.emb-ec4ad8 .school-item{ display: flex; align-items: center; gap: 16px; padding: 16px 20px; border-bottom: 1px solid var(--border); background: white; }
+.emb-ec4ad8 .school-item:last-child{ border-bottom: none; }
+.emb-ec4ad8 .school-item:nth-child(even){ background: #f8fafd; }
+.emb-ec4ad8 .school-icon{ font-size: 24px; flex-shrink: 0; }
+.emb-ec4ad8 .school-name{ font-weight: 700; font-size: 15px; margin-bottom: 2px; }
+.emb-ec4ad8 .school-area{ font-size: 13px; color: var(--text-light); }
+.emb-ec4ad8 .school-badge{ margin-left: auto; flex-shrink: 0; background: var(--green-light); color: var(--green); font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 20px; border: 1px solid #b8e0c8; }
+.emb-ec4ad8 .steps{ counter-reset: step; }
+.emb-ec4ad8 .step-item{ display: flex; gap: 20px; padding: 20px 0; border-bottom: 1px solid var(--border); }
+.emb-ec4ad8 .step-item:last-child{ border-bottom: none; }
+.emb-ec4ad8 .step-num{ width: 44px; height: 44px; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 18px; flex-shrink: 0; }
+.emb-ec4ad8 .step-content h4{ font-size: 16px; font-weight: 700; margin-bottom: 6px; }
+.emb-ec4ad8 .step-content p{ font-size: 14px; color: var(--text-light); margin: 0; }
+.emb-ec4ad8 .caution-box{ background: #fffbec; border: 1px solid #f0c040; border-radius: 10px; padding: 20px 24px; margin: 20px 0; font-size: 15px; }
+.emb-ec4ad8 .caution-box::before{ content: '⚠️ 注意'; display: block; font-weight: 700; color: #c27c0e; margin-bottom: 8px; }
+.emb-ec4ad8 .info-box{ background: var(--primary-light); border: 1px solid #c5d9f0; border-radius: 10px; padding: 20px 24px; margin: 20px 0; font-size: 15px; }
+.emb-ec4ad8 .info-box::before{ content: 'ℹ️ ポイント'; display: block; font-weight: 700; color: var(--primary); margin-bottom: 8px; }
+.emb-ec4ad8 .cta-box{ background: linear-gradient(135deg, #1a5fa8, #0d3b6e); color: white; border-radius: 16px; padding: 40px 36px; text-align: center; margin-top: 48px; }
+.emb-ec4ad8 .cta-box h3{ border: none; padding: 0; color: white; font-size: 22px; margin-bottom: 16px; }
+.emb-ec4ad8 .cta-box p{ opacity: 0.9; margin-bottom: 24px; font-size: 15px; }
+.emb-ec4ad8 .cta-btn{ display: inline-block; background: var(--accent); color: white; font-weight: 700; font-size: 17px; padding: 16px 40px; border-radius: 50px; text-decoration: none; }
+.emb-ec4ad8 .summary-box{ background: var(--green-light); border: 1px solid #b8e0c8; border-radius: 12px; padding: 28px 32px; margin: 32px 0; }
+.emb-ec4ad8 .summary-box h3{ border-left: 4px solid var(--green); color: var(--green); margin-top: 0; padding-left: 14px; font-size: 18px; margin-bottom: 16px; }
+@media (max-width: 600px){.emb-ec4ad8 .section{ padding: 24px 16px; }
+.emb-ec4ad8 .money-box .amount{ font-size: 40px; }
+.emb-ec4ad8 .rate-table{ font-size: 13px; }
+.emb-ec4ad8 .rate-table th, .emb-ec4ad8 .rate-table td{ padding: 10px 8px; }
+.emb-ec4ad8 .school-item{ flex-wrap: wrap; }
+.emb-ec4ad8 .school-badge{ margin-left: 0; }}</style>
+<header class="article-header">
+  <span class="category">社会人・看護受験</span>
+  <h1>看護学校の学費が最大192万円戻ってくる？<br>専門実践教育訓練給付金を徹底解説<br>【熊本県内対象校一覧付き・2026年版】</h1>
+  <p class="meta">江原予備校 看護受験ブログ｜2026年最新情報</p>
+</header>
+
+<div class="container">
+
+  <div class="lead">
+    「看護師になりたいけど、学費が心配…」という社会人の方へ。<br>
+    一定の条件を満たせば<strong>看護学校の学費が最大80%給付</strong>される制度があります。<br>
+    3年間で<strong>最大192万円</strong>が戻ってくる可能性も。熊本県内の対象校一覧とともに、制度の仕組みをわかりやすく解説します。
+  </div>
+
+  <div class="toc">
+    <h2>📋 この記事の目次</h2>
+    <ol>
+      <li><a href="#what">専門実践教育訓練給付金とは？</a></li>
+      <li><a href="#amount">いくらもらえる？給付額の詳細</a></li>
+      <li><a href="#condition">受給条件（自分が対象か確認）</a></li>
+      <li><a href="#kumamoto">熊本県内の対象校一覧</a></li>
+      <li><a href="#how">申請の流れ・手順</a></li>
+      <li><a href="#support">教育訓練支援給付金も活用しよう</a></li>
+      <li><a href="#summary">まとめ</a></li>
+    </ol>
+  </div>
+
+  <section class="section" id="what">
+    <h2>専門実践教育訓練給付金とは？</h2>
+    <p>専門実践教育訓練給付金とは、<strong>厚生労働大臣が指定した教育訓練講座を受講・修了した場合に、学費の一部をハローワークから給付</strong>する制度です。</p>
+    <p>看護師は国家資格が必要な職種であり社会的需要も高いことから、看護師養成課程を持つ学校の多くがこの指定を受けています。</p>
+    <p>社会人として働いた経験がある方が「もう一度学び直して看護師になりたい」と思ったとき、この制度が学費の大きな支えになります。</p>
+    <div class="info-box">
+      この制度は在職中の方も、離職中の方も対象になる場合があります。「自分は対象になるかな？」と思ったら、まずハローワークか江原予備校にご相談ください。
+    </div>
+  </section>
+
+  <section class="section" id="amount">
+    <h2>いくらもらえる？給付額の詳細</h2>
+    <div class="money-box">
+      <div class="label">3年間の最大給付額</div>
+      <div class="amount">192万円</div>
+      <div class="note">※条件をすべて満たした場合。看護師養成課程（3年制）の場合</div>
+    </div>
+    <p>給付率は受講状況や就職状況によって3段階に分かれています。</p>
+    <table class="rate-table">
+      <thead>
+        <tr><th>条件</th><th>給付率</th><th>年間上限</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>受講中（6ヶ月ごとに支給）</td><td><span class="rate-badge">50%</span></td><td>40万円</td></tr>
+        <tr><td>資格取得＋1年以内に就職</td><td><span class="rate-badge green">70%</span></td><td>56万円</td></tr>
+        <tr><td>上記＋賃金が受講前より5%以上上昇</td><td><span class="rate-badge gold">80%</span></td><td>64万円</td></tr>
+      </tbody>
+    </table>
+    <div class="caution-box">
+      教材費（教科書代・白衣代など）は給付対象経費に含まれません。入学金と授業料が対象です。
+    </div>
+  </section>
+
+  <section class="section" id="condition">
+    <h2>受給条件（自分が対象か確認）</h2>
+    <h3>はじめて利用する方</h3>
+    <ul class="check-list">
+      <li>受講開始日までに<strong>雇用保険の被保険者期間が通算2年以上</strong>ある</li>
+      <li>厚生労働大臣が指定した講座を受講する</li>
+      <li>受講開始前にハローワークで手続きを済ませている</li>
+    </ul>
+    <h3>2回目以降の方</h3>
+    <ul class="check-list">
+      <li>前回の受講開始日から<strong>3年以上</strong>の雇用保険被保険者期間がある</li>
+    </ul>
+    <div class="caution-box">
+      受講開始前にハローワークへの手続きが必須です。手続きを忘れると給付を受けられなくなります。入学が決まったら早めに動きましょう。
+    </div>
+  </section>
+
+  <section class="section" id="kumamoto">
+    <h2>熊本県内の対象校一覧</h2>
+    <p>以下は江原予備校が確認した、熊本県内で専門実践教育訓練給付金の対象講座を持つ学校の一覧です。</p>
+
+    <div class="school-category">
+      <div class="school-category-title">🏥 正看護師養成学校</div>
+      <div class="school-list">
+        <div class="school-item">
+          <div class="school-icon">🏫</div>
+          <div><div class="school-name">熊本市医師会看護専門学校</div><div class="school-area">熊本市中央区｜第1・第2看護学科</div></div>
+          <span class="school-badge">給付金対象</span>
+        </div>
+        <div class="school-item">
+          <div class="school-icon">🏫</div>
+          <div><div class="school-name">熊本保健科学大学</div><div class="school-area">熊本市北区</div></div>
+          <span class="school-badge">給付金対象</span>
+        </div>
+        <div class="school-item">
+          <div class="school-icon">🏫</div>
+          <div><div class="school-name">熊本労災看護専門学校</div><div class="school-area">八代市</div></div>
+          <span class="school-badge">給付金対象</span>
+        </div>
+        <div class="school-item">
+          <div class="school-icon">🏫</div>
+          <div><div class="school-name">天草郡市医師会附属 天草市立本渡看護専門学校</div><div class="school-area">天草市</div></div>
+          <span class="school-badge">給付金対象</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="school-category">
+      <div class="school-category-title">💉 准看護師養成学校</div>
+      <div class="school-list">
+        <div class="school-item">
+          <div class="school-icon">🏫</div>
+          <div><div class="school-name">宇城看護高等専修学校</div><div class="school-area">宇城市</div></div>
+          <span class="school-badge">給付金対象</span>
+        </div>
+        <div class="school-item">
+          <div class="school-icon">🏫</div>
+          <div><div class="school-name">鹿本医師会看護学校</div><div class="school-area">山鹿市</div></div>
+          <span class="school-badge">給付金対象</span>
+        </div>
+        <div class="school-item">
+          <div class="school-icon">🏫</div>
+          <div><div class="school-name">天草准看護高等専修学校</div><div class="school-area">天草市</div></div>
+          <span class="school-badge">給付金対象</span>
+        </div>
+        <div class="school-item">
+          <div class="school-icon">🏫</div>
+          <div><div class="school-name">八代看護学校</div><div class="school-area">八代市</div></div>
+          <span class="school-badge">給付金対象</span>
+        </div>
+        <div class="school-item">
+          <div class="school-icon">🏫</div>
+          <div><div class="school-name">人吉球磨准看護学院</div><div class="school-area">人吉市</div></div>
+          <span class="school-badge">給付金対象</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="school-category">
+      <div class="school-category-title">🦷 その他医療系専門学校</div>
+      <div class="school-list">
+        <div class="school-item">
+          <div class="school-icon">🏫</div>
+          <div><div class="school-name">熊本歯科衛生士専門学院</div><div class="school-area">熊本市</div></div>
+          <span class="school-badge">給付金対象</span>
+        </div>
+        <div class="school-item">
+          <div class="school-icon">🏫</div>
+          <div><div class="school-name">熊本歯科技術専門学校</div><div class="school-area">熊本市</div></div>
+          <span class="school-badge">給付金対象</span>
+        </div>
+        <div class="school-item">
+          <div class="school-icon">🏫</div>
+          <div><div class="school-name">熊本総合医療リハビリテーション学院</div><div class="school-area">熊本市</div></div>
+          <span class="school-badge">給付金対象</span>
+        </div>
+        <div class="school-item">
+          <div class="school-icon">🏫</div>
+          <div><div class="school-name">熊本保育医療スポーツ専門学校</div><div class="school-area">熊本市</div></div>
+          <span class="school-badge">給付金対象</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="caution-box">
+      対象講座・対象校は変更される場合があります。最新情報は各学校またはお住まいのハローワークで必ずご確認ください。
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <h2>申請の流れ・手順</h2>
+    <div class="steps">
+      <div class="step-item">
+        <div class="step-num">1</div>
+        <div class="step-content">
+          <h4>ハローワークで受給資格の確認</h4>
+          <p>お住まいのハローワークへ。雇用保険の被保険者期間など、受給できるか事前確認が必要です。</p>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-num">2</div>
+        <div class="step-content">
+          <h4>ジョブ・カードの作成</h4>
+          <p>キャリアコンサルタントとの面談を経てジョブ・カードを作成します。受講前に必要な書類です。</p>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-num">3</div>
+        <div class="step-content">
+          <h4>受講開始1ヶ月前までにハローワークで手続き</h4>
+          <p><strong>受講開始日の1ヶ月前まで</strong>に「教育訓練給付金及び教育訓練支援給付金受給資格確認票」を提出します。</p>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-num">4</div>
+        <div class="step-content">
+          <h4>看護学校に入学・受講開始</h4>
+          <p>指定講座への入学・受講を開始します。</p>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-num">5</div>
+        <div class="step-content">
+          <h4>6ヶ月ごとに給付金を受給</h4>
+          <p>受講中は6ヶ月ごとにハローワークへ申請し、学費の50%相当を受け取ります。</p>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-num">6</div>
+        <div class="step-content">
+          <h4>卒業・資格取得後に追加給付</h4>
+          <p>看護師免許を取得し、1年以内に就職した場合は追加で20%の給付を受け取れます。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="support">
+    <h2>教育訓練支援給付金も一緒に活用しよう</h2>
+    <p>専門実践教育訓練給付金と<strong>セットで受給できる</strong>制度が「教育訓練支援給付金」です。</p>
+    <p>45歳未満で離職中の方が対象で、在学中に<strong>離職前の賃金の約60%相当</strong>が毎月支給されます。学業に専念しながら生活費を確保できます。</p>
+    <div class="caution-box">
+      教育訓練支援給付金の最新の受付期間についてはハローワークでご確認ください。
+    </div>
+  </section>
+
+  <div class="summary-box" id="summary">
+    <h3>この記事のまとめ</h3>
+    <ul class="check-list">
+      <li>専門実践教育訓練給付金は<strong>学費の最大80%（年間最大64万円）</strong>が給付される制度</li>
+      <li>3年制看護師養成課程なら<strong>最大192万円</strong>の給付も可能</li>
+      <li>受給条件は<strong>雇用保険の被保険者期間が通算2年以上</strong>であること</li>
+      <li>熊本県内では正看護・准看護・医療系専門学校合わせて<strong>13校以上</strong>が対象</li>
+      <li><strong>受講前にハローワークへの手続きが必須</strong>（忘れると給付されない）</li>
+      <li>離職中・45歳未満の方は「教育訓練支援給付金」も活用可能</li>
+    </ul>
+  </div>
+
+  <div class="cta-box">
+    <h3>看護受験の準備、江原予備校がサポートします</h3>
+    <p>
+      給付金制度を活用して看護学校合格を目指したい社会人の方へ。<br>
+      江原予備校の医療看護部では、完全個別指導と独自開発GAMBAシステムで<br>
+      社会人・シングルマザーの方の看護受験を全力サポートしています。
+    </p>
+    <a href="https://kogenyobikou.jp" class="cta-btn">無料相談はこちら →</a>
+  </div>
+
+</div>
+</div>
+</section>
