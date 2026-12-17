@@ -225,6 +225,7 @@ fs.writeFileSync(idx, home);
 
 // sitemap.xml
 const urls = [];
+const pageMod = {};
 (function walk(dir) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     const p = path.join(dir, e.name);
@@ -232,11 +233,13 @@ const urls = [];
     else if (e.name === 'index.html') {
       const html = fs.readFileSync(p, 'utf8');
       if (/noindex/.test(html)) continue;
+      const mt = html.match(/article:modified_time" content="([\d-]+)"/);
+      if (mt) pageMod['/' + path.relative(OUT, path.dirname(p)).split(path.sep).join('/') + '/'] = mt[1];
       urls.push('/' + path.relative(OUT, path.dirname(p)).split(path.sep).join('/') + (dir === OUT ? '' : '/'));
     }
   }
 })(OUT);
-const lastmod = Object.fromEntries(posts.map(p => [p.url, p.updated || p.date]));
+const lastmod = { ...pageMod, ...Object.fromEntries(posts.map(p => [p.url, p.updated || p.date])) };
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(u => u.replace(/\/+$/, '/')).sort().map(u => `  <url><loc>${SITE}${encodeURI(u)}</loc>${lastmod[u] ? `<lastmod>${lastmod[u]}</lastmod>` : ''}</url>`).join('\n')}
